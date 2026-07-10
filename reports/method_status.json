@@ -1,0 +1,23 @@
+{
+  "degraded": false,
+  "methods": [
+    {
+      "candidate_count": 210,
+      "method": "residual_anomaly",
+      "reason": "",
+      "status": "completed"
+    },
+    {
+      "candidate_count": 12,
+      "method": "decoupling",
+      "reason": "",
+      "status": "completed"
+    },
+    {
+      "candidate_count": 4,
+      "method": "trajectory_cluster",
+      "reason": "",
+      "status": "completed"
+    }
+  ]
+}

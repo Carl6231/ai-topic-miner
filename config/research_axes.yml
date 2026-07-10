@@ -1,0 +1,21 @@
+# Used only for scoring and prompt context. Adjust these weights after you see
+# the first reports.
+importance_weights:
+  health: 1.00
+  poverty: 1.00
+  climate: 1.00
+  education: 0.85
+  energy: 0.85
+  demography: 0.75
+  gender: 0.75
+  technology: 0.75
+  economy: 0.65
+
+preferred_bridges:
+  - [health, climate]
+  - [health, energy]
+  - [poverty, climate]
+  - [education, demography]
+  - [technology, education]
+  - [gender, health]
+  - [energy, gender]

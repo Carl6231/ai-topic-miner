@@ -1,0 +1,51 @@
+# Local data and credentials
+/data/
+/.env
+/.venv/
+
+# Generated Python files
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/src/ai_topic_miner.egg-info/
+
+# Operating-system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated reports are excluded by default. Keep the reproducibility inputs,
+# final Phase 13 submission package, and publication-facing figures below.
+/reports/*
+!/reports/fetch_status.json
+!/reports/method_status.json
+!/reports/run_summary.json
+!/reports/indicator_profile.csv
+!/reports/candidates.csv
+!/reports/top_candidates.md
+!/reports/sensitivity_summary.csv
+!/reports/figures/
+!/reports/figures/figure_summary.csv
+!/reports/phase5_exclusion_audit.csv
+!/reports/phase6_derived_metrics.csv
+!/reports/phase6_positive_deviance.csv
+!/reports/phase6_typology_summary.csv
+!/reports/phase7_manual_case_audit.csv
+!/reports/final_main_results_table.csv
+!/reports/final_case_examples_table.csv
+!/reports/child_health_pressure_typology.csv
+!/reports/transition_economy_sensitivity.csv
+!/reports/pressure_metric_contrast.csv
+!/reports/manuscript_package_v4/
+/reports/manuscript_package_v4/*
+!/reports/manuscript_package_v4/manuscript_with_references_v1.md
+!/reports/manuscript_package_v4/references.bib
+!/reports/manuscript_package_v5/
+/reports/manuscript_package_v5/*
+!/reports/manuscript_package_v5/article_version_descriptive_screening.md
+!/reports/manuscript_package_v6/
+!/reports/manuscript_package_v6/**
+!/reports/phase5_final_figures/
+!/reports/phase5_final_figures/**
+!/reports/phase6_innovation_figures/
+!/reports/phase6_innovation_figures/**

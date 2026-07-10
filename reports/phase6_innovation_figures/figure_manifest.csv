@@ -1,0 +1,6 @@
+figure_id,path,status,description
+efficiency_frontier_scatter,reports/phase6_innovation_figures/efficiency_frontier_scatter.png,written,Scatter of child survival gains versus per-capita CO2e change by typology_v2; not causal efficiency.
+typology_v2_summary_bar,reports/phase6_innovation_figures/typology_v2_summary_bar.png,written,Country counts by Phase 6 typology_v2.
+peer_adjusted_positive_deviance_plot,reports/phase6_innovation_figures/peer_adjusted_positive_deviance_plot.png,written,Top peer-adjusted positive deviance scores; case-study candidates only.
+representative_country_trajectories_v2,reports/phase6_innovation_figures/representative_country_trajectories_v2.png,written,Trajectories for representative countries across typology_v2 categories.
+sensitivity_exclusion_comparison_v2,reports/phase6_innovation_figures/sensitivity_exclusion_comparison_v2.png,written,Comparison of Phase 5 and Phase 6 classification counts after hard exclusions.

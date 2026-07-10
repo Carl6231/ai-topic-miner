@@ -1,0 +1,128 @@
+# Minimal starter set. Keep it small until the pipeline works end-to-end.
+# Fields:
+#   role: welfare | pressure | mechanism | baseline
+#   direction: higher_is_better | lower_is_better | neutral
+#
+# The first MVP uses World Bank WDI as the main country-year source and OWID
+# chart downloads as an auxiliary source. Add more indicators only after the
+# fetch -> normalize -> discover -> synthesize flow is verified.
+
+analysis:
+  # Raw fetches retain aggregates for transparency; this controls analysis filtering.
+  start_year: 1990
+  end_year: 2023
+  min_pair_obs: 120
+  min_pair_countries: 25
+  min_country_obs: 8
+  top_n_candidates: 30
+  countries_only: true
+  allow_aggregates: false
+
+worldbank:
+  enabled: true
+  indicators:
+    - id: NY.GDP.PCAP.PP.KD
+      name: GDP per capita, PPP, constant international dollars
+      theme: economy
+      role: baseline
+      direction: higher_is_better
+      unit: constant international dollars
+
+    - id: SP.DYN.LE00.IN
+      name: Life expectancy at birth
+      theme: health
+      role: welfare
+      direction: higher_is_better
+      unit: years
+
+    - id: SH.DYN.MORT
+      name: Mortality rate, under-5
+      theme: health
+      role: welfare
+      direction: lower_is_better
+      unit: deaths per 1,000 live births
+
+    - id: SI.POV.DDAY
+      name: Extreme poverty headcount ratio
+      theme: poverty
+      role: welfare
+      direction: lower_is_better
+      unit: percent of population
+
+    - id: SE.SEC.ENRR
+      name: School enrollment, secondary
+      theme: education
+      role: mechanism
+      direction: higher_is_better
+      unit: percent gross enrollment
+
+    - id: SP.DYN.TFRT.IN
+      name: Fertility rate
+      theme: demography
+      role: mechanism
+      direction: neutral
+      unit: births per woman
+
+    - id: EG.ELC.ACCS.ZS
+      name: Access to electricity
+      theme: energy
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+
+    - id: EG.CFT.ACCS.ZS
+      name: Access to clean fuels and technologies for cooking
+      theme: energy
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+
+    - id: EN.GHG.CO2.PC.CE.AR5
+      name: Carbon dioxide emissions excluding LULUCF per capita
+      theme: climate
+      role: pressure
+      direction: lower_is_better
+      unit: t CO2e per capita
+
+    - id: EG.USE.PCAP.KG.OE
+      name: Energy use per capita
+      theme: energy
+      role: pressure
+      direction: lower_is_better
+      unit: kg of oil equivalent per capita
+
+    - id: SH.XPD.CHEX.PC.CD
+      name: Current health expenditure per capita
+      theme: health
+      role: mechanism
+      direction: neutral
+      unit: current US dollars
+
+    - id: SL.TLF.CACT.FE.ZS
+      name: Female labor force participation rate
+      theme: gender
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of female population ages 15+
+
+    - id: IT.NET.USER.ZS
+      name: Individuals using the Internet
+      theme: technology
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+
+owid:
+  enabled: true
+  strict: false
+  charts:
+    - slug: life-expectancy
+      theme: health
+      role: welfare
+      direction: higher_is_better
+      unit: years
+    - slug: annual-co2-emissions-per-country
+      theme: climate
+      role: pressure
+      direction: lower_is_better
+      unit: tonnes

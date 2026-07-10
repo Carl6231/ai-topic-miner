@@ -1,0 +1,7 @@
+blocker,previous_status,resolution,status_after_resolution,residual_risk
+single numeric modest/material CO2e cutoff,manual_review_required,Do not claim or report a standalone cutoff; lock typology by deterministic Phase 5 CSV label mapping.,resolved_by_disclosure,Reviewer may ask for original Phase 5 implementation source; response should be that this is a frozen-output screening typology.
+Zambia main-example conflict,unresolved in earlier packages,Downgraded Zambia to supplementary_example because Phase 7 manual audit is missing.,resolved,Zambia cannot be restored to main text until manual audit is added.
+main examples lack case lock,manual_review_required,"Created main_example_manual_audit_lock.csv for Romania, United States, Czechia, Nepal, and Bangladesh.",resolved_for_package,Human authors should still confirm narrative context before submission.
+citation placeholder marker,manual_review_required,Removed remaining marker and used existing package v4 citation keys.,resolved_for_package,Citation style and source access details still need target-formatting review.
+claim boundary flags,resolved,Claim audit result: 0 FLAG.,resolved,None if final wording is not expanded.
+62/61/15 reproducibility,resolved,Reproducibility audit result: True.,resolved,None for frozen-output reproduction.

@@ -1,0 +1,16 @@
+indicator_id,indicator_name,source,theme,role,direction,unit,n_obs,n_countries,year_min,year_max,value_min,value_median,value_max,year_span
+SP.DYN.TFRT.IN,Fertility rate,worldbank,demography,mechanism,neutral,births per woman,16868,260,1960,2024,0.582,3.297,8.864,65
+SP.DYN.LE00.IN,Life expectancy at birth,worldbank,health,welfare,higher_is_better,years,16866,260,1960,2024,10.989,67.36741897684189,86.497,65
+EG.ELC.ACCS.ZS,Access to electricity,worldbank,energy,mechanism,higher_is_better,percent of population,7722,259,1990,2023,0.533898532390594,98.6633543594883,100.0,34
+SE.SEC.ENRR,"School enrollment, secondary",worldbank,education,mechanism,higher_is_better,percent gross enrollment,8120,249,1970,2025,0.0,66.02175929486324,164.079818725586,56
+EN.GHG.CO2.PC.CE.AR5,Carbon dioxide emissions excluding LULUCF per capita,worldbank,climate,pressure,lower_is_better,t CO2e per capita,13530,246,1970,2024,0.0,2.073477484429495,202.865184351252,55
+NY.GDP.PCAP.PP.KD,"GDP per capita, PPP, constant international dollars",worldbank,economy,baseline,higher_is_better,constant international dollars,8290,242,1990,2024,510.82282292831,12142.6301012543,174569.523171267,35
+IT.NET.USER.ZS,Individuals using the Internet,worldbank,technology,mechanism,higher_is_better,percent of population,6812,241,1990,2025,0.0,20.9912367316712,100.0,36
+SH.DYN.MORT,"Mortality rate, under-5",worldbank,health,welfare,lower_is_better,"deaths per 1,000 live births",13366,239,1960,2024,1.3,41.4,780.9,65
+owid:life-expectancy:Life_expectancy,Life expectancy,owid,health,welfare,higher_is_better,years,19452,236,1543,2023,10.9891,64.83395,86.3724,481
+SH.XPD.CHEX.PC.CD,Current health expenditure per capita,worldbank,health,mechanism,neutral,current US dollars,5593,236,2000,2024,4.17578602,259.33764648,13473.19335938,25
+EG.CFT.ACCS.ZS,Access to clean fuels and technologies for cooking,worldbank,energy,mechanism,higher_is_better,percent of population,5568,232,2000,2023,0.0,79.2682038901949,100.0,24
+SL.TLF.CACT.FE.ZS,Female labor force participation rate,worldbank,gender,mechanism,higher_is_better,percent of female population ages 15+,8266,230,1990,2025,4.663,51.0965,90.451,36
+EG.USE.PCAP.KG.OE,Energy use per capita,worldbank,energy,pressure,lower_is_better,kg of oil equivalent per capita,6551,222,1990,2024,0.0,1204.7148088211,21557.4750763638,35
+owid:annual-co2-emissions-per-country:Annual_CO_emissions,Annual CO₂ emissions,owid,climate,pressure,lower_is_better,tonnes,23408,215,1750,2024,0.0,2775638.5,12289037000.0,275
+SI.POV.DDAY,Extreme poverty headcount ratio,worldbank,poverty,welfare,lower_is_better,percent of population,2832,181,1963,2025,0.0,2.8499999999999996,97.0,63

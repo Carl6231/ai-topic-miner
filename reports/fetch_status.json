@@ -1,0 +1,26 @@
+{
+  "degraded": false,
+  "sources": [
+    {
+      "detail": "",
+      "observation_count": 120384,
+      "requested_indicators": 13,
+      "source": "worldbank",
+      "status": "success"
+    },
+    {
+      "chart": "life-expectancy",
+      "detail": "",
+      "observation_count": 19452,
+      "source": "owid",
+      "status": "success"
+    },
+    {
+      "chart": "annual-co2-emissions-per-country",
+      "detail": "",
+      "observation_count": 23408,
+      "source": "owid",
+      "status": "success"
+    }
+  ]
+}

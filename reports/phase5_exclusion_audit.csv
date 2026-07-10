@@ -1,0 +1,178 @@
+country_code,country_name,exclusion_reason,affected_indicator,affected_candidate,excluded_from_main_analysis,retained_for_sensitivity_only
+AFE,Africa Eastern and Southern,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+AFW,Africa Western and Central,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+AIA,Anguilla,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ARB,Arab World,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ATA,Antarctica,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+BES,Bonaire Sint Eustatius and Saba,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+BLM,Saint Barthelemy,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+CEB,Central Europe and the Baltics,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+COK,Cook Islands,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+CSS,Caribbean small states,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+CXR,Christmas Island,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+EAP,East Asia & Pacific (excluding high income),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+EAR,Early-demographic dividend,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+EAS,East Asia & Pacific,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ECA,Europe & Central Asia (excluding high income),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ECS,Europe & Central Asia,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+EMU,Euro area,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ESH,Western Sahara,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+EUU,European Union,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+FLK,Falkland Islands,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+GGY,Guernsey,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+GLP,Guadeloupe,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+GUF,French Guiana,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+HPC,Heavily indebted poor countries (HIPC),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+IBD,IBRD only,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+IBT,IDA & IBRD total,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+IDA,IDA total,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+IDB,IDA blend,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+IDX,IDA only,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+JEY,Jersey,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+LAC,Latin America & Caribbean (excluding high income),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+LCN,Latin America & Caribbean,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+LDC,Least developed countries: UN classification,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+LMY,Low & middle income,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+LTE,Late-demographic dividend,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MIC,Middle income,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MSR,Montserrat,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MTQ,Martinique,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+MYT,Mayotte,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+NAC,North America,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+NIU,Niue,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+OED,OECD members,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+OSS,Other small states,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+PRE,Pre-demographic dividend,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+PSS,Pacific island small states,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+PST,Post-demographic dividend,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+REU,Reunion,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SAS,South Asia,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SHN,Saint Helena,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SPM,Saint Pierre and Miquelon,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SSA,Sub-Saharan Africa (excluding high income),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SSF,Sub-Saharan Africa,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+SST,Small states,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TEA,East Asia & Pacific (IDA & IBRD countries),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TEC,Europe & Central Asia (IDA & IBRD countries),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TKL,Tokelau,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TLA,Latin America & the Caribbean (IDA & IBRD countries),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TSA,South Asia (IDA & IBRD),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TSS,Sub-Saharan Africa (IDA & IBRD countries),aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+TWN,Taiwan,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+VAT,Vatican,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+WLD,World,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+WLF,Wallis and Futuna,aggregate_or_non_real_country,all_phase5_main_metrics,phase5_final_topic,True,False
+ABW,Aruba,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+ABW,Aruba,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+AFG,Afghanistan,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+AND,Andorra,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+AND,Andorra,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+ASM,American Samoa,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+ASM,American Samoa,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+ATG,Antigua and Barbuda,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BDI,Burundi,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BHS,"Bahamas, The",incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BLZ,Belize,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BMU,Bermuda,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+BMU,Bermuda,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BRB,Barbados,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+BTN,Bhutan,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+CAF,Central African Republic,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+CHI,Channel Islands,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+CHI,Channel Islands,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+CHI,Channel Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+COM,Comoros,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+CPV,Cabo Verde,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+CUW,Curacao,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+CUW,Curacao,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+CYM,Cayman Islands,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+CYM,Cayman Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+DJI,Djibouti,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+DMA,Dominica,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+ERI,Eritrea,incomplete_endpoint_years_1992_2023,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+FJI,Fiji,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+FRO,Faroe Islands,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+FRO,Faroe Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+FSM,"Micronesia, Fed. Sts.",no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GIB,Gibraltar,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+GIN,Guinea,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GMB,"Gambia, The",incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GNB,Guinea-Bissau,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GRD,Grenada,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GRL,Greenland,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+GRL,Greenland,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GUM,Guam,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+GUM,Guam,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+GUY,Guyana,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+HKG,"Hong Kong SAR, China",no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+IMN,Isle of Man,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+IMN,Isle of Man,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+IMN,Isle of Man,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+KHM,Cambodia,incomplete_endpoint_years_1995_2023,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+KIR,Kiribati,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+KNA,St. Kitts and Nevis,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+LAO,Lao PDR,incomplete_endpoint_years_2000_2023,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+LBR,Liberia,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+LCA,St. Lucia,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+LIE,Liechtenstein,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+LIE,Liechtenstein,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+LIE,Liechtenstein,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+LSO,Lesotho,incomplete_endpoint_years_2004_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MAC,"Macao SAR, China",no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+MAC,"Macao SAR, China",no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MAF,St. Martin (French part),no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+MAF,St. Martin (French part),no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+MAF,St. Martin (French part),no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MCO,Monaco,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+MCO,Monaco,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MDV,Maldives,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MHL,Marshall Islands,incomplete_endpoint_years_2004_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MLI,Mali,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MNE,Montenegro,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+MNE,Montenegro,incomplete_endpoint_years_2005_2023,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MNP,Northern Mariana Islands,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+MNP,Northern Mariana Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MRT,Mauritania,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+MWI,Malawi,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+NAM,Namibia,zero_start_value_percent_change_unreliable,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+NCL,New Caledonia,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+NCL,New Caledonia,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+NRU,Nauru,zero_start_value_percent_change_unreliable,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+NRU,Nauru,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+PLW,Palau,incomplete_endpoint_years_1990_1990,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+PNG,Papua New Guinea,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+PRI,Puerto Rico (US),no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+PRI,Puerto Rico (US),no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+PSE,West Bank and Gaza,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+PSE,West Bank and Gaza,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+PYF,French Polynesia,no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+PYF,French Polynesia,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SLB,Solomon Islands,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SLE,Sierra Leone,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SMR,San Marino,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+SMR,San Marino,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SOM,"Somalia, Fed. Rep.",no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SRB,Serbia,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+SSD,South Sudan,South Sudan excluded: energy starts in 2012 and 1990 health series is not a continuous South Sudan country-history baseline,all_phase5_main_metrics,phase5_final_topic,True,False
+STP,Sao Tome and Principe,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SUR,Suriname,incomplete_endpoint_years_2000_2023,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SXM,Sint Maarten (Dutch part),no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+SXM,Sint Maarten (Dutch part),no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+SXM,Sint Maarten (Dutch part),no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+SYC,Seychelles,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+TCA,Turks and Caicos Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+TLS,Timor-Leste,incomplete_endpoint_years_2004_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+TON,Tonga,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+TUV,Tuvalu,zero_start_value_percent_change_unreliable,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+TUV,Tuvalu,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+VCT,St. Vincent and the Grenadines,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+VGB,British Virgin Islands,no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+VIR,Virgin Islands (U.S.),no_observation_in_1990_2023_window,SH.DYN.MORT,"0c2e530ecb68,222a03b07922",True,True
+VIR,Virgin Islands (U.S.),no_observation_in_1990_2023_window,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+VUT,Vanuatu,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+WSM,Samoa,incomplete_endpoint_years_1990_2007,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True
+XKX,Kosovo,no_observation_in_1990_2023_window,EN.GHG.CO2.PC.CE.AR5,"222a03b07922,4d459028dfd7",True,True
+XKX,Kosovo,incomplete_endpoint_years_2000_2014,EG.USE.PCAP.KG.OE,0c2e530ecb68,True,True

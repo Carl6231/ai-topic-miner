@@ -1,0 +1,75 @@
+{
+  "analysis_countries": 217,
+  "analysis_year_max": 2023,
+  "analysis_year_min": 1990,
+  "candidates": 30,
+  "countries": 283,
+  "country_codes_after_filter": 217,
+  "country_codes_before_filter": 283,
+  "fetch_status": {
+    "degraded": false,
+    "sources": [
+      {
+        "detail": "",
+        "observation_count": 120384,
+        "requested_indicators": 13,
+        "source": "worldbank",
+        "status": "success"
+      },
+      {
+        "chart": "life-expectancy",
+        "detail": "",
+        "observation_count": 19452,
+        "source": "owid",
+        "status": "success"
+      },
+      {
+        "chart": "annual-co2-emissions-per-country",
+        "detail": "",
+        "observation_count": 23408,
+        "source": "owid",
+        "status": "success"
+      }
+    ]
+  },
+  "figures_written": 5,
+  "indicators": 15,
+  "method_status": {
+    "degraded": false,
+    "methods": [
+      {
+        "candidate_count": 210,
+        "method": "residual_anomaly",
+        "reason": "",
+        "status": "completed"
+      },
+      {
+        "candidate_count": 12,
+        "method": "decoupling",
+        "reason": "",
+        "status": "completed"
+      },
+      {
+        "candidate_count": 4,
+        "method": "trajectory_cluster",
+        "reason": "",
+        "status": "completed"
+      }
+    ]
+  },
+  "observations_rows": 163244,
+  "outputs": [
+    "data/processed/observations.csv",
+    "reports/fetch_status.json",
+    "reports/method_status.json",
+    "data/processed/country_metadata.csv",
+    "reports/indicator_profile.csv",
+    "reports/candidates.csv",
+    "reports/top_candidates.md",
+    "reports/sensitivity_summary.csv",
+    "reports/figures/figure_summary.csv"
+  ],
+  "sensitivity_rows": 90,
+  "year_max": 2025,
+  "year_min": 1543
+}

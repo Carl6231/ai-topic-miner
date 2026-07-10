@@ -1,0 +1,5 @@
+figure_id,path,status,description
+child_mortality_vs_percap_co2_typology_scatter,reports/phase5_final_figures/child_mortality_vs_percap_co2_typology_scatter.png,written,Typology scatter for under-5 mortality and per-capita CO2e endpoint changes
+child_mortality_vs_energy_typology_scatter,reports/phase5_final_figures/child_mortality_vs_energy_typology_scatter.png,written,Typology scatter for under-5 mortality and energy-use endpoint changes
+typology_country_examples_trajectory,reports/phase5_final_figures/typology_country_examples_trajectory.png,written,Trajectory plot for example countries across typology classes
+main_vs_sensitivity_comparison,reports/phase5_final_figures/main_vs_sensitivity_comparison.png,written,Evidence-country typology counts before and after excluding transition/special cases

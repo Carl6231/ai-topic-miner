@@ -1,0 +1,139 @@
+country_code,country_name,region,income_group,health_gain_rank_within_region,pressure_change_rank_within_region,health_gain_rank_within_income_group,pressure_change_rank_within_income_group,positive_deviance_score,positive_deviance_type,caveat
+AGO,Angola,Sub-Saharan Africa ,Lower middle income,3.0,5.0,1.0,7.0,0.8998887652947719,peer_adjusted_low_pressure_positive_deviance,case-study candidate only; not causal success pattern
+EST,Estonia,Europe & Central Asia,High income,15.0,2.0,6.0,2.0,0.8896321070234113,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,1.0,17.0,3.0,5.0,0.8773291925465838,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+NER,Niger,Sub-Saharan Africa ,Low income,1.0,9.0,1.0,5.0,0.8541114058355437,peer_adjusted_health_positive_deviance,case-study candidate only; not causal success pattern
+ROU,Romania,Europe & Central Asia,High income,12.0,13.0,3.0,12.0,0.8125,peer_adjusted_low_pressure_positive_deviance,case-study candidate only; not causal success pattern
+HTI,Haiti,Latin America & Caribbean ,Lower middle income,2.0,4.0,12.0,12.0,0.7771260997067448,peer_adjusted_health_positive_deviance,case-study candidate only; not causal success pattern
+USA,United States,North America,High income,1.0,1.0,44.0,5.0,0.7740384615384616,peer_adjusted_low_pressure_positive_deviance,case-study candidate only; not causal success pattern
+CZE,Czechia,Europe & Central Asia,High income,25.0,4.0,20.0,4.0,0.7474916387959867,not_positive_deviance,case-study candidate only; not causal success pattern
+GEO,Georgia,Europe & Central Asia,Upper middle income,8.0,19.0,17.0,6.0,0.7391304347826086,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+GAB,Gabon,Sub-Saharan Africa ,Upper middle income,24.0,1.0,9.0,4.0,0.736247947454844,not_positive_deviance,case-study candidate only; not causal success pattern
+NPL,Nepal,South Asia,Lower middle income,2.0,1.0,5.0,22.0,0.7358870967741936,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+ARM,Armenia,Europe & Central Asia,Upper middle income,7.0,21.0,16.0,7.0,0.7336956521739131,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,1.0,6.0,10.0,3.0,0.7259615384615385,not_positive_deviance,case-study candidate only; not causal success pattern
+MDA,Moldova,Europe & Central Asia,Upper middle income,13.0,5.0,32.0,2.0,0.7225672877846792,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+BGD,Bangladesh,South Asia,Lower middle income,1.0,2.0,4.0,25.0,0.719758064516129,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+LVA,Latvia,Europe & Central Asia,High income,16.0,18.0,10.0,15.0,0.7155100334448161,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+ZMB,Zambia,Sub-Saharan Africa ,Lower middle income,6.0,17.0,2.0,13.0,0.71412680756396,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+LUX,Luxembourg,Europe & Central Asia,High income,30.0,1.0,28.0,1.0,0.7125836120401338,not_positive_deviance,case-study candidate only; not causal success pattern
+NGA,Nigeria,Sub-Saharan Africa ,Lower middle income,15.0,6.0,10.0,8.0,0.707174638487208,not_positive_deviance,case-study candidate only; not causal success pattern
+LTU,Lithuania,Europe & Central Asia,High income,22.0,11.0,17.0,11.0,0.7065217391304348,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+ETH,Ethiopia,Sub-Saharan Africa ,Low income,4.0,12.0,3.0,8.0,0.7062334217506632,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,17.0,1.0,19.0,3.0,0.7038461538461538,not_positive_deviance,case-study candidate only; not causal success pattern
+GTM,Guatemala,Latin America & Caribbean ,Upper middle income,4.0,11.0,8.0,19.0,0.7034632034632035,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,5.0,16.0,25.0,1.0,0.7031907433380085,transition_flagged_positive_deviance,case-study candidate only; not causal success pattern; transition/special case
+RUS,Russian Federation,Europe & Central Asia,High income,14.0,24.0,4.0,20.0,0.6985785953177257,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+MNG,Mongolia,East Asia & Pacific,Upper middle income,1.0,8.0,2.0,32.0,0.6928571428571428,not_positive_deviance,case-study candidate only; not causal success pattern
+SVK,Slovak Republic,Europe & Central Asia,High income,26.0,8.0,22.0,8.0,0.6914715719063544,not_positive_deviance,case-study candidate only; not causal success pattern
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,6.0,32.0,14.0,8.0,0.6853002070393375,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,8.0,1.0,12.0,1.0,0.6717948717948717,not_positive_deviance,case-study candidate only; not causal success pattern
+PER,Peru,Latin America & Caribbean ,Upper middle income,3.0,14.0,4.0,25.0,0.6688311688311689,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,4.0,27.0,22.0,2.0,0.6649719495091165,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,2.0,8.0,15.0,17.0,0.6580645161290322,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,2.0,35.0,17.0,4.0,0.6565568022440393,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+BGR,Bulgaria,Europe & Central Asia,High income,20.0,20.0,15.0,16.0,0.6540551839464883,not_positive_deviance,case-study candidate only; not causal success pattern
+UKR,Ukraine,Europe & Central Asia,Upper middle income,24.0,3.0,37.0,1.0,0.6498447204968945,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+TZA,Tanzania,Sub-Saharan Africa ,Lower middle income,7.0,21.0,3.0,15.0,0.6468298109010011,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+RWA,Rwanda,Sub-Saharan Africa ,Low income,9.0,11.0,6.0,7.0,0.633289124668435,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+MEX,Mexico,Latin America & Caribbean ,Upper middle income,10.0,6.0,21.0,16.0,0.6325757575757576,not_positive_deviance,case-study candidate only; not causal success pattern
+BLR,Belarus,Europe & Central Asia,Upper middle income,19.0,12.0,35.0,3.0,0.6281055900621118,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+BRA,Brazil,Latin America & Caribbean ,Upper middle income,7.0,12.0,11.0,23.0,0.6163419913419913,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+IDN,Indonesia,East Asia & Pacific,Upper middle income,3.0,9.0,5.0,34.0,0.6130952380952381,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+HUN,Hungary,Europe & Central Asia,High income,17.0,28.0,11.0,23.0,0.6124581939799332,not_positive_deviance,case-study candidate only; not causal success pattern
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,5.0,12.0,7.0,29.0,0.6101190476190477,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+MOZ,Mozambique,Sub-Saharan Africa ,Low income,2.0,19.0,2.0,12.0,0.6054376657824935,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+UGA,Uganda,Sub-Saharan Africa ,Low income,5.0,16.0,4.0,10.0,0.6054376657824934,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+MMR,Myanmar,East Asia & Pacific,Lower middle income,2.0,6.0,16.0,23.0,0.6016129032258064,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CMR,Cameroon,Sub-Saharan Africa ,Lower middle income,20.0,7.0,17.0,9.0,0.5909343715239155,not_positive_deviance,case-study candidate only; not causal success pattern
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,10.0,37.0,20.0,10.0,0.588768115942029,not_positive_deviance,case-study candidate only; not causal success pattern
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,11.0,5.0,30.0,12.0,0.5869047619047619,not_positive_deviance,case-study candidate only; not causal success pattern
+SLV,El Salvador,Latin America & Caribbean ,Upper middle income,6.0,15.0,10.0,26.0,0.5817099567099567,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa ,Low income,18.0,8.0,9.0,4.0,0.5815649867374004,not_positive_deviance,case-study candidate only; not causal success pattern
+MDG,Madagascar,Sub-Saharan Africa ,Low income,14.0,10.0,8.0,6.0,0.5795755968169761,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,12.0,4.0,13.0,2.0,0.575,not_positive_deviance,case-study candidate only; not causal success pattern
+COL,Colombia,Latin America & Caribbean ,Upper middle income,13.0,5.0,28.0,15.0,0.5741341991341992,not_positive_deviance,case-study candidate only; not causal success pattern
+TGO,Togo,Sub-Saharan Africa ,Lower middle income,17.0,14.0,13.0,11.0,0.5725806451612904,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+POL,Poland,Europe & Central Asia,High income,18.0,31.0,12.0,27.0,0.566680602006689,not_positive_deviance,case-study candidate only; not causal success pattern
+NIC,Nicaragua,Latin America & Caribbean ,Lower middle income,5.0,7.0,23.0,19.0,0.563782991202346,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+PRY,Paraguay,Latin America & Caribbean ,Upper middle income,11.0,8.0,25.0,18.0,0.5627705627705628,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+DNK,Denmark,Europe & Central Asia,High income,38.0,6.0,40.0,6.0,0.560200668896321,not_positive_deviance,case-study candidate only; not causal success pattern
+ZAF,South Africa,Sub-Saharan Africa ,Upper middle income,25.0,2.0,29.0,11.0,0.5582922824302136,not_positive_deviance,case-study candidate only; not causal success pattern
+BOL,Bolivia,Latin America & Caribbean ,Lower middle income,1.0,16.0,6.0,30.0,0.5553519061583578,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+PHL,Philippines,East Asia & Pacific,Upper middle income,6.0,7.0,24.0,22.0,0.5547619047619048,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+BEL,Belgium,Europe & Central Asia,High income,33.0,14.0,31.0,13.0,0.5535117056856187,not_positive_deviance,case-study candidate only; not causal success pattern
+ECU,Ecuador,Latin America & Caribbean ,Upper middle income,9.0,13.0,15.0,24.0,0.5524891774891775,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+TCD,Chad,Sub-Saharan Africa ,Low income,10.0,15.0,7.0,9.0,0.5324933687002652,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+GBR,United Kingdom,Europe & Central Asia,High income,40.0,7.0,42.0,7.0,0.5294732441471571,not_positive_deviance,case-study candidate only; not causal success pattern
+ALB,Albania,Europe & Central Asia,Upper middle income,11.0,42.0,22.0,14.0,0.5204451345755694,not_positive_deviance,case-study candidate only; not causal success pattern
+DEU,Germany,Europe & Central Asia,High income,39.0,9.0,41.0,9.0,0.5192307692307693,not_positive_deviance,case-study candidate only; not causal success pattern
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,8.0,16.0,1.0,46.0,0.5086538461538461,not_positive_deviance,case-study candidate only; not causal success pattern
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,9.0,44.0,18.0,20.0,0.5085403726708075,transition_flagged,case-study candidate only; not causal success pattern; transition/special case
+AUS,Australia,East Asia & Pacific,High income,12.0,2.0,37.0,26.0,0.5067307692307692,not_positive_deviance,case-study candidate only; not causal success pattern
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,20.0,2.0,36.0,17.0,0.5048076923076923,not_positive_deviance,case-study candidate only; not causal success pattern
+VEN,"Venezuela, RB",Latin America & Caribbean ,Lower middle income,21.0,2.0,31.0,3.0,0.5032991202346041,not_positive_deviance,case-study candidate only; not causal success pattern
+NZL,New Zealand,East Asia & Pacific,High income,11.0,3.0,32.0,32.0,0.5019230769230769,not_positive_deviance,case-study candidate only; not causal success pattern
+SWZ,Eswatini,Sub-Saharan Africa ,Lower middle income,26.0,4.0,28.0,6.0,0.5005561735261401,not_positive_deviance,case-study candidate only; not causal success pattern
+ZWE,Zimbabwe,Sub-Saharan Africa ,Lower middle income,27.0,3.0,29.0,5.0,0.5005561735261401,not_positive_deviance,case-study candidate only; not causal success pattern
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,19.0,3.0,24.0,30.0,0.5,not_positive_deviance,case-study candidate only; not causal success pattern
+TUR,Turkiye,Europe & Central Asia,Upper middle income,3.0,46.0,6.0,38.0,0.4945652173913044,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+SEN,Senegal,Sub-Saharan Africa ,Lower middle income,12.0,25.0,7.0,21.0,0.4885984427141268,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+KEN,Kenya,Sub-Saharan Africa ,Lower middle income,22.0,13.0,21.0,10.0,0.4816462736373749,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+BEN,Benin,Sub-Saharan Africa ,Lower middle income,13.0,24.0,9.0,20.0,0.48053392658509453,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,4.0,10.0,20.0,28.0,0.4790322580645162,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,3.0,11.0,19.0,29.0,0.4790322580645161,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+JAM,Jamaica,Latin America & Caribbean ,Upper middle income,19.0,3.0,39.0,13.0,0.47510822510822515,not_positive_deviance,case-study candidate only; not causal success pattern
+CUB,Cuba,Latin America & Caribbean ,Upper middle income,22.0,1.0,42.0,9.0,0.4696969696969697,not_positive_deviance,case-study candidate only; not causal success pattern
+BFA,Burkina Faso,Sub-Saharan Africa ,Low income,8.0,20.0,5.0,13.0,0.46816976127320953,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+GRC,Greece,Europe & Central Asia,High income,31.0,26.0,29.0,22.0,0.465510033444816,not_positive_deviance,case-study candidate only; not causal success pattern
+GNQ,Equatorial Guinea,Sub-Saharan Africa ,Upper middle income,11.0,29.0,1.0,37.0,0.458128078817734,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+ITA,Italy,Europe & Central Asia,High income,29.0,30.0,26.0,25.0,0.45464046822742465,not_positive_deviance,case-study candidate only; not causal success pattern
+FIN,Finland,Europe & Central Asia,High income,44.0,10.0,47.0,10.0,0.4529682274247491,not_positive_deviance,case-study candidate only; not causal success pattern
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,13.0,7.0,30.0,14.0,0.43629032258064515,not_positive_deviance,case-study candidate only; not causal success pattern
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,15.0,13.0,9.0,43.0,0.43461538461538457,not_positive_deviance,case-study candidate only; not causal success pattern
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,9.0,14.0,23.0,30.0,0.4339285714285715,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,5.0,11.0,19.0,39.0,0.43333333333333335,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+URY,Uruguay,Latin America & Caribbean ,High income,15.0,18.0,5.0,42.0,0.43138111888111896,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+SVN,Slovenia,Europe & Central Asia,High income,27.0,34.0,23.0,31.0,0.42934782608695654,not_positive_deviance,case-study candidate only; not causal success pattern
+HND,Honduras,Latin America & Caribbean ,Lower middle income,8.0,9.0,26.0,26.0,0.42631964809384165,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+IRL,Ireland,Europe & Central Asia,High income,37.0,23.0,38.0,19.0,0.42035953177257523,not_positive_deviance,case-study candidate only; not causal success pattern
+PRT,Portugal,Europe & Central Asia,High income,23.0,39.0,18.0,37.0,0.4191053511705686,not_positive_deviance,case-study candidate only; not causal success pattern
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,10.0,19.0,2.0,51.0,0.4173076923076924,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+NLD,Netherlands,Europe & Central Asia,High income,43.0,15.0,46.0,14.0,0.4168060200668896,not_positive_deviance,case-study candidate only; not causal success pattern
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,6.0,18.0,13.0,41.0,0.4154761904761905,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CIV,Cote d'Ivoire,Sub-Saharan Africa ,Lower middle income,19.0,23.0,14.0,18.0,0.41323692992213573,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CHN,China,East Asia & Pacific,Upper middle income,4.0,15.0,12.0,42.0,0.40714285714285714,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,7.0,9.0,27.0,27.0,0.4056451612903226,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+IND,India,South Asia,Lower middle income,3.0,4.0,7.0,31.0,0.3971774193548387,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+THA,Thailand,East Asia & Pacific,Upper middle income,7.0,10.0,27.0,35.0,0.39285714285714285,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+GHA,Ghana,Sub-Saharan Africa ,Lower middle income,16.0,26.0,11.0,24.0,0.389043381535039,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+SGP,Singapore,East Asia & Pacific,High income,13.0,5.0,39.0,36.0,0.38237179487179485,not_positive_deviance,case-study candidate only; not causal success pattern
+LKA,Sri Lanka,South Asia,Upper middle income,4.0,3.0,33.0,21.0,0.37797619047619047,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CAN,Canada,North America,High income,2.0,2.0,52.0,28.0,0.375,not_positive_deviance,case-study candidate only; not causal success pattern
+PAN,Panama,Latin America & Caribbean ,High income,16.0,20.0,7.0,45.0,0.3732517482517482,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+SWE,Sweden,Europe & Central Asia,High income,42.0,22.0,45.0,18.0,0.3697742474916388,not_positive_deviance,case-study candidate only; not causal success pattern
+CRI,Costa Rica,Latin America & Caribbean ,High income,20.0,10.0,27.0,41.0,0.3645104895104895,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+KOR,"Korea, Rep.",East Asia & Pacific,High income,9.0,14.0,14.0,49.0,0.35673076923076924,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+JPN,Japan,East Asia & Pacific,High income,14.0,4.0,49.0,33.0,0.3487179487179487,not_positive_deviance,case-study candidate only; not causal success pattern
+AUT,Austria,Europe & Central Asia,High income,35.0,33.0,34.0,29.0,0.3480351170568562,not_positive_deviance,case-study candidate only; not causal success pattern
+ARG,Argentina,Latin America & Caribbean ,Upper middle income,14.0,17.0,31.0,28.0,0.33116883116883117,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CHL,Chile,Latin America & Caribbean ,High income,18.0,19.0,16.0,44.0,0.32342657342657344,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+COG,"Congo, Rep.",Sub-Saharan Africa ,Lower middle income,23.0,22.0,24.0,16.0,0.32285873192436043,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+HRV,Croatia,Europe & Central Asia,High income,28.0,43.0,25.0,40.0,0.3221153846153846,not_positive_deviance,case-study candidate only; not causal success pattern
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,14.0,20.0,8.0,52.0,0.32115384615384623,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+FRA,France,Europe & Central Asia,High income,41.0,29.0,43.0,24.0,0.3179347826086957,not_positive_deviance,case-study candidate only; not causal success pattern
+DOM,Dominican Republic,Latin America & Caribbean ,Upper middle income,12.0,21.0,26.0,33.0,0.3084415584415584,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+CHE,Switzerland,Europe & Central Asia,High income,45.0,25.0,48.0,21.0,0.308319397993311,not_positive_deviance,case-study candidate only; not causal success pattern
+NOR,Norway,Europe & Central Asia,High income,34.0,38.0,32.0,35.0,0.3070652173913043,not_positive_deviance,case-study candidate only; not causal success pattern
+CYP,Cyprus,Europe & Central Asia,High income,31.0,41.0,29.0,39.0,0.3022575250836121,not_positive_deviance,case-study candidate only; not causal success pattern
+ESP,Spain,Europe & Central Asia,High income,36.0,36.0,35.0,34.0,0.29744983277591974,not_positive_deviance,case-study candidate only; not causal success pattern
+SDN,Sudan,Sub-Saharan Africa ,Low income,21.0,18.0,11.0,11.0,0.296419098143236,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,21.0,45.0,36.0,27.0,0.28907867494824013,not_positive_deviance,case-study candidate only; not causal success pattern
+TTO,Trinidad and Tobago,Latin America & Caribbean ,High income,17.0,22.0,13.0,50.0,0.28627622377622375,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,18.0,17.0,21.0,47.0,0.2701923076923077,not_positive_deviance,case-study candidate only; not causal success pattern
+BWA,Botswana,Sub-Saharan Africa ,Upper middle income,28.0,27.0,34.0,17.0,0.25143678160919547,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,16.0,15.0,38.0,31.0,0.2386904761904762,not_positive_deviance,case-study candidate only; not causal success pattern
+MYS,Malaysia,East Asia & Pacific,Upper middle income,10.0,13.0,40.0,40.0,0.18571428571428567,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+ISL,Iceland,Europe & Central Asia,High income,46.0,40.0,50.0,38.0,0.13001672240802678,not_positive_deviance,case-study candidate only; not causal success pattern
+BRN,Brunei Darussalam,East Asia & Pacific,High income,15.0,12.0,51.0,48.0,0.11698717948717946,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
+MUS,Mauritius,Sub-Saharan Africa ,Upper middle income,29.0,28.0,41.0,36.0,0.07943349753694581,health_gain_with_pressure_penalty,case-study candidate only; not causal success pattern
