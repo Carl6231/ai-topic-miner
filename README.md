@@ -11,7 +11,7 @@ The starter implementation uses two sources:
 1. **World Bank WDI / Indicators API** as the primary country-year database.
 2. **Our World in Data Grapher chart downloads** as an auxiliary source.
 
-Data Commons, WHO, FAOSTAT, OECD, IMF, V-Dem, WID, and OpenAlex are intentionally left for phase 2. The first goal is to make the pipeline reproducible before expanding source coverage.
+Data Commons, FAOSTAT, OECD, IMF, V-Dem, WID, and OpenAlex are intentionally left for phase 2. WHO GHE is used only by the isolated child infectious-mortality mainline below.
 
 ## Install
 
@@ -74,6 +74,27 @@ the command's `--model` option. The core pipeline does not require an API key
 or an LLM model configuration.
 
 The LLM is used only after statistical screening. It receives the candidate evidence table and is instructed to generate structured research questions, mechanisms, methods, and caveats.
+
+## Child infectious-mortality infrastructure screen
+
+The focused WHO GHE + WDI mainline is isolated from the original MVP outputs:
+
+```bash
+python -m topic_miner.cli run-infectious-screen \
+  --config config/infectious_child_mortality.yml
+```
+
+It builds annual 2000–2021 under-five diarrhoeal-disease and lower-respiratory-infection outcomes by summing the WHO GHE `Y0T1` and `Y1T4` age groups; malaria is retained as an optional outcome but is disabled by default. Safely managed water and sanitation form the WASH composite, while clean cooking and electricity form the household-energy composite. No missing endpoint is interpolated, and all labels are descriptive relative screens rather than causal findings.
+
+Focused outputs are written under `data/processed/infectious_screen/` and `reports/infectious_screen/`. The latter includes acquisition status, coverage, trajectory summaries, threshold sensitivity, screening candidates, a machine-readable run manifest, and `RUN_REPORT.md`.
+
+Verify the completed live-data artifacts independently with:
+
+```bash
+python scripts/verify_infectious_screen.py
+```
+
+The main command also downloads the six official country workbooks in memory, confirms their `0-4` point estimates against the annual OData construction after converting thousands to persons, records workbook hashes, and does not persist the workbook bytes. `python scripts/reconcile_ghe_xlsx_anchors.py` can rerun that gate independently.
 
 ## What the algorithms do
 

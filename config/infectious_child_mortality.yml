@@ -1,0 +1,119 @@
+study:
+  title: "WASH and household-energy trajectory mismatch in preventable child infectious mortality"
+  design: descriptive_cross_country_screen
+  claim_boundary: "Screening patterns are descriptive and must not be interpreted as causal effects or attributable deaths."
+  redistribution_status: "BLOCKER_GHE_REDISTRIBUTION_LICENSE"
+
+analysis:
+  start_year: 2000
+  end_year: 2021
+  start_window: [2000, 2004]
+  end_window: [2017, 2021]
+  min_years_per_core_metric: 10
+  min_endpoint_span_years: 15
+  min_eligible_countries_per_required_cause: 80
+  robust_z_threshold: 0.5
+  robust_z_clip: 5.0
+  sensitivity_thresholds: [0.25, 0.5, 1.0]
+  female_education_lag_years: 5
+
+who_ghe:
+  expected_country_count: 183
+  causes:
+    - code: 110
+      slug: diarrhoeal_diseases
+      name: Diarrhoeal diseases
+      required: true
+    - code: 390
+      slug: lower_respiratory_infections
+      name: Lower respiratory infections
+      required: true
+    - code: 220
+      slug: malaria
+      name: Malaria
+      required: false
+      screen_enabled: false
+
+worldbank:
+  enabled: true
+  indicators:
+    - id: SH.H2O.SMDW.ZS
+      key: safely_managed_drinking_water
+      required: true
+      name: People using safely managed drinking water services
+      theme: wash
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+      upstream_provider: WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene
+    - id: SH.STA.SMSS.ZS
+      key: safely_managed_sanitation
+      required: true
+      name: People using safely managed sanitation services
+      theme: wash
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+      upstream_provider: WHO/UNICEF Joint Monitoring Programme for Water Supply, Sanitation and Hygiene
+    - id: EG.CFT.ACCS.ZS
+      key: clean_cooking_access
+      required: true
+      name: Access to clean fuels and technologies for cooking
+      theme: household_energy
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+      upstream_provider: WHO Global Household Energy Database
+    - id: EG.ELC.ACCS.ZS
+      key: electricity_access
+      required: true
+      name: Access to electricity
+      theme: household_energy
+      role: mechanism
+      direction: higher_is_better
+      unit: percent of population
+      upstream_provider: Tracking SDG 7 custodian agencies
+    - id: SH.XPD.CHEX.GD.ZS
+      key: health_spending_gdp_percent
+      required: false
+      name: Current health expenditure
+      theme: health_services
+      role: context
+      direction: higher_is_better
+      unit: percent of GDP
+      upstream_provider: WHO Global Health Expenditure Database
+    - id: SH.XPD.CHEX.PP.CD
+      key: health_spending_ppp_per_capita
+      required: false
+      name: Current health expenditure per capita, PPP
+      theme: health_services
+      role: sensitivity_context
+      direction: higher_is_better
+      unit: current international dollars
+      upstream_provider: WHO Global Health Expenditure Database
+    - id: SE.SEC.ENRR.FE
+      key: female_secondary_enrollment
+      required: false
+      name: School enrollment, secondary, female (participation proxy)
+      theme: education
+      role: context
+      direction: higher_is_better
+      unit: percent gross enrollment
+      upstream_provider: UNESCO Institute for Statistics
+    - id: SP.DYN.TFRT.IN
+      key: fertility_rate
+      required: false
+      name: Fertility rate, total
+      theme: demography
+      role: context
+      direction: lower_is_better
+      unit: births per woman
+      upstream_provider: United Nations Population Division and national statistical offices
+
+indicator_groups:
+  wash_access:
+    - safely_managed_drinking_water
+    - safely_managed_sanitation
+  household_energy_access:
+    - clean_cooking_access
+    - electricity_access

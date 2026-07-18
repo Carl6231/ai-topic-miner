@@ -348,6 +348,13 @@ def cmd_run_mvp(args: argparse.Namespace) -> None:
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
 
+def cmd_run_infectious_screen(args: argparse.Namespace) -> None:
+    from topic_miner.infectious_pipeline import run_infectious_screen
+
+    manifest = run_infectious_screen(args.config)
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Mine candidate research questions from public country-year datasets.")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -375,6 +382,13 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--limit", type=int, default=15)
     run.add_argument("--model", default=None)
     run.set_defaults(func=cmd_run_mvp)
+
+    infectious = sub.add_parser(
+        "run-infectious-screen",
+        help="Run the WHO GHE plus WDI child-infectious-mortality trajectory screen.",
+    )
+    infectious.add_argument("--config", default="config/infectious_child_mortality.yml")
+    infectious.set_defaults(func=cmd_run_infectious_screen)
 
     return parser
 
