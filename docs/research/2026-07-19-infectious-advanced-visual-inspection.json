@@ -1,0 +1,34 @@
+{
+  "status": "PASS_VISUAL_INSPECTION",
+  "inspected_at": "2026-07-19",
+  "inspector": "Codex rendered-artifact review",
+  "criteria": {
+    "rendered_without_clipping": true,
+    "labels_and_legends_readable": true,
+    "counts_match_machine_readable_outputs": true,
+    "policy_claim_states_visible_on_event_panels": true,
+    "causal_language_absent": true
+  },
+  "figures": [
+    {
+      "path": "reports/infectious_advanced/figures/figure1_stability_status.png",
+      "sha256": "6a9be74ae165b4e4eb7e40099df58f9367c44767c1091779ce24211ec5b6b41e",
+      "finding": "PASS: three stability categories and counts 313, 45, and 8 are readable."
+    },
+    {
+      "path": "reports/infectious_advanced/figures/figure2_peer_benchmark.png",
+      "sha256": "25f8138c3e37ea54ccd9c2e75189a9cde4e27061159d564bb0437ecf1c758e28",
+      "finding": "PASS: both causes, identity reference, axes, and point cloud render clearly."
+    },
+    {
+      "path": "reports/infectious_advanced/figures/figure3_transition_order.png",
+      "sha256": "ae054cad3d85122671e8edbf13c563fb5dde8efd897aab4cf8ab02143bff370d",
+      "finding": "PASS: transition labels and counts are readable; absence of first/synchronous types is not hidden."
+    },
+    {
+      "path": "reports/infectious_advanced/figures/figure4_policy_event_paths.png",
+      "sha256": "da5b53c61ec5b1790c6325c5fd5aac6f1cae735aa2ce952d3ffe014215db1ca4",
+      "finding": "PASS: event years, treated/synthetic paths, and every claim or blocker state are visible."
+    }
+  ]
+}

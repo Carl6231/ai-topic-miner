@@ -1,0 +1,96 @@
+study:
+  title: "Stable infrastructure-transition mismatches in preventable child infectious mortality"
+  design: "global longitudinal descriptive screen with temporal holdout and audited policy-event tests"
+  claim_boundary: "All country screens, peer residuals, sequence comparisons, and policy-event estimates are associational; no causal, attributable-death, or policy-effectiveness claim is permitted."
+
+analysis:
+  start_year: 2000
+  end_year: 2021
+  causes: [110, 390]
+  endpoint_windows:
+    - {id: full, start: [2000, 2004], end: [2017, 2021]}
+    - {id: covid_free, start: [2000, 2004], end: [2015, 2019]}
+  composite_modes: [arithmetic, geometric, bottleneck]
+  thresholds: [0.25, 0.5, 1.0]
+  primary_threshold: 0.5
+  min_years_per_metric: 10
+  min_endpoint_span_years: 13
+  structural_support_min: 0.75
+  strict_threshold_support_min: 0.80
+  temporal_holdout:
+    discovery: [2000, 2010]
+    validation: [2011, 2021]
+    endpoint_width: 3
+  transition:
+    gain_thresholds: [5.0, 10.0, 15.0]
+    rolling_windows: [4, 5, 6]
+    synchrony_years: 3
+    already_high_threshold: 90.0
+    min_observed_years: 10
+  peer_benchmark:
+    folds: 5
+    random_seed: 20260719
+    ridge_alphas: [0.1, 1.0, 10.0, 100.0]
+  policy:
+    pre_years: 5
+    post_years: 5
+    min_donors: 10
+    max_pre_rmspe_ratio: 0.50
+    min_exposure_first_stage_pp: 3.0
+    placebo_p_threshold: 0.10
+    max_placebo_pre_rmspe_multiple: 5.0
+
+additional_worldbank_indicators:
+  - {id: SH.H2O.BASW.ZS, key: basic_drinking_water, name: People using at least basic drinking water services, theme: wash, role: alternate_exposure, direction: higher_is_better, unit: percent of population, required: false}
+  - {id: SH.STA.BASS.ZS, key: basic_sanitation, name: People using at least basic sanitation services, theme: wash, role: alternate_exposure, direction: higher_is_better, unit: percent of population, required: false}
+  - {id: NY.GDP.PCAP.PP.KD, key: gdp_per_capita_ppp_constant, name: GDP per capita PPP, theme: socioeconomic, role: peer_context, direction: neutral, unit: constant 2021 international dollars, required: false}
+  - {id: SP.URB.TOTL.IN.ZS, key: urban_population_percent, name: Urban population, theme: demography, role: peer_context, direction: neutral, unit: percent of population, required: false}
+  - {id: SH.IMM.IDPT, key: dpt_immunization, name: DPT immunization, theme: health_services, role: peer_context, direction: higher_is_better, unit: percent ages 12-23 months, required: false}
+  - {id: SH.IMM.MEAS, key: measles_immunization, name: Measles immunization, theme: health_services, role: peer_context, direction: higher_is_better, unit: percent ages 12-23 months, required: false}
+
+policy_events:
+  - id: IDN_LPG_2007
+    country_code: IDN
+    country_name: Indonesia
+    event_year: 2007
+    exposure: household_energy_access
+    primary_cause_code: 390
+    policy: Kerosene-to-LPG Conversion Program
+    source_url: https://documents1.worldbank.org/curated/en/105441468044144806/pdf/792790ESW0P1290ox0377371B00PUBLIC00.pdf
+    source_type: World Bank retrospective report
+  - id: RWA_ELECTRICITY_2009
+    country_code: RWA
+    country_name: Rwanda
+    event_year: 2009
+    exposure: household_energy_access
+    primary_cause_code: 390
+    policy: Electricity Access Rollout Program
+    source_url: https://openknowledge.worldbank.org/entities/publication/492de88a-4f5a-5e95-98e1-613a8bfcc1f5
+    source_type: World Bank evaluation
+  - id: ETH_ONE_WASH_2013
+    country_code: ETH
+    country_name: Ethiopia
+    event_year: 2013
+    exposure: wash_access
+    primary_cause_code: 110
+    policy: One WASH National Programme
+    source_url: https://www.worldbank.org/en/results/2025/10/23/strengthening-sustainable-wash-access-and-resilience-in-ethiopia
+    source_type: World Bank results brief
+  - id: IND_SBM_2014
+    country_code: IND
+    country_name: India
+    event_year: 2014
+    exposure: wash_access
+    primary_cause_code: 110
+    policy: Swachh Bharat Mission
+    source_url: https://swachhbharatmission.ddws.gov.in/about-us
+    source_type: Government of India programme page
+  - id: IND_PMUY_2016
+    country_code: IND
+    country_name: India
+    event_year: 2016
+    exposure: household_energy_access
+    primary_cause_code: 390
+    policy: Pradhan Mantri Ujjwala Yojana
+    source_url: https://www.pmuy.gov.in/about.html
+    source_type: Government of India programme page

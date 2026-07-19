@@ -94,6 +94,20 @@ Verify the completed live-data artifacts independently with:
 python scripts/verify_infectious_screen.py
 ```
 
+Run the specification-locked advanced stability, transition-order, peer-benchmark,
+selection-bias, and audited policy-event layer after the primary screen:
+
+```bash
+python -m topic_miner.cli run-infectious-advanced
+python scripts/verify_infectious_advanced.py
+```
+
+The advanced command writes machine-readable diagnostics, four figures, a run
+report, and a manuscript draft under `reports/infectious_advanced/`. Every
+result remains ecological and associational; policy events have explicit
+`BLOCKED_*` states when donor, first-stage, pretreatment-fit, or time-window
+requirements fail.
+
 The main command also downloads the six official country workbooks in memory, confirms their `0-4` point estimates against the annual OData construction after converting thousands to persons, records workbook hashes, and does not persist the workbook bytes. `python scripts/reconcile_ghe_xlsx_anchors.py` can rerun that gate independently.
 
 ## What the algorithms do

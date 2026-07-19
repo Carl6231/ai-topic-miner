@@ -355,6 +355,13 @@ def cmd_run_infectious_screen(args: argparse.Namespace) -> None:
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
 
 
+def cmd_run_infectious_advanced(args: argparse.Namespace) -> None:
+    from topic_miner.infectious_advanced_pipeline import run_infectious_advanced
+
+    manifest = run_infectious_advanced(args.config, args.base_config)
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Mine candidate research questions from public country-year datasets.")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -389,6 +396,14 @@ def build_parser() -> argparse.ArgumentParser:
     )
     infectious.add_argument("--config", default="config/infectious_child_mortality.yml")
     infectious.set_defaults(func=cmd_run_infectious_screen)
+
+    advanced = sub.add_parser(
+        "run-infectious-advanced",
+        help="Run stability, transition-order, peer, selection, and policy-event analyses.",
+    )
+    advanced.add_argument("--config", default="config/infectious_advanced.yml")
+    advanced.add_argument("--base-config", default="config/infectious_child_mortality.yml")
+    advanced.set_defaults(func=cmd_run_infectious_advanced)
 
     return parser
 
