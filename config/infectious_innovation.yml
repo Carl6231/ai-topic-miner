@@ -1,0 +1,79 @@
+study:
+  title: "Identifiability, multistate paths, and complementarity of WASH-household energy transitions in child infectious mortality"
+  design: "global longitudinal descriptive innovation layer with official service-quality and inequality validation"
+  claim_boundary: "All sequence supports, state transitions, predictive model comparisons, inequality gaps, evidence states, and research-priority scores are descriptive. No causal synergy, mediation, attributable death, country performance ranking, or policy effect is estimated."
+
+analysis:
+  start_year: 2000
+  end_year: 2021
+  transition_identifiability:
+    wash_versions: [safely_managed, at_least_basic]
+    composite_modes: [arithmetic, geometric, bottleneck]
+    gain_thresholds: [5.0, 10.0, 15.0]
+    rolling_windows: [4, 5, 6]
+    synchrony_years: 3
+    already_high_threshold: 90.0
+    min_observed_years: 10
+    clear_support: 0.80
+    material_gain_pp: 5.0
+    minimum_definition_coverage: 0.75
+  multistate:
+    access_thresholds: [40.0, 50.0, 60.0]
+    uncertainty_scales: [5.0, 10.0]
+    minimum_definition_coverage: 0.50
+  complementarity:
+    folds: 5
+    ridge_alpha: 10.0
+    bootstrap_replicates: 1000
+    random_seed: 20260721
+    minimum_relative_rmse_improvement: 0.02
+    minimum_bootstrap_support: 0.90
+  jmp_validation:
+    reconciliation_tolerance_pp: 0.50
+    minimum_paired_rows: 500
+
+official_sources:
+  jmp_world_household:
+    url: https://washdata.org/data/country/WLD/household/download
+    license: "CC BY 3.0 IGO per UNICEF/JMP download notice"
+    vintage: "2025 household update, estimates through 2024; analysis restricted to 2000-2021"
+  jmp_inequalities:
+    url_template: https://washdata.org/data/country/{country_code}/inequalities/download
+    scope: "stable-core countries only"
+
+extension_gates:
+  climate_resilience:
+    status: BLOCKED_CLIMATE_SHOCK_INPUT_NOT_ACQUIRED
+    estimand: "difference in infectious-mortality anomaly after a prespecified flood or extreme-rainfall shock by pre-shock dual-infrastructure state"
+    required_inputs: "audited country/subnational shock timing and intensity; pre-shock infrastructure; negative-control periods; conflict and reporting-quality covariates"
+    falsification: "event-time leads, alternate shock thresholds, unaffected causes, spatial spillover buffers, and source-vintage sensitivity"
+    stop_rule: "do not estimate if event timing, geographic exposure, or at least five pre-shock years are unavailable"
+    paper_scope: "separate climate-resilience paper"
+  energy_service_quality:
+    status: BLOCKED_NO_COMPARABLE_ANNUAL_ENERGY_USE_RELIABILITY_SERIES
+    estimand: "agreement between national clean-cooking/electricity access and sustained household use, fuel stacking, PM2.5/CO, and electricity reliability"
+    required_inputs: "harmonized household fuel-use and reliability observations with survey weights and dates"
+    falsification: "survey-vintage, rural-urban, wealth, and fuel-stacking sensitivity"
+    stop_rule: "do not treat nominal access as exclusive use or reliable service"
+    paper_scope: "measurement-validation extension"
+  infection_linked_microvalidation:
+    status: BLOCKED_CHILD_OUTCOME_MICRODATA_NOT_IN_JMP_WORKBOOK
+    estimand: "within-survey association of measured service quality/use with severe child diarrhoea or LRI, preserving survey design"
+    required_inputs: "authorized DHS/MICS/LSMS child, household, biomarker and cluster files plus harmonized outcome definitions"
+    falsification: "negative-control outcomes, alternate recall windows, survey-design replication, and national-to-micro aggregation checks"
+    stop_rule: "do not infer child infection risk from WASH inequality tables alone"
+    paper_scope: "cross-scale validation paper"
+  india_target_trial:
+    status: BLOCKED_SUBNATIONAL_IMPLEMENTATION_AND_CLINICAL_OUTCOME_DATA
+    estimand: "district-level intention-to-treat effect of prespecified SBM implementation intensity on severe childhood diarrhoeal events"
+    required_inputs: "district-month implementation/adoption, births or child person-time, objective clinical outcomes, competing policies, migration, weather, vaccination and nutrition"
+    falsification: "pretrends, leads, negative-control outcomes, spillover buffers, alternate exposure definitions and unmeasured-confounding sensitivity"
+    stop_rule: "no causal claim without a credible rollout rule or exchangeability strategy and validated first stage"
+    paper_scope: "separate target-trial emulation following TARGET 2025"
+  randomized_sequence_trial:
+    status: BLOCKED_PROSPECTIVE_TRIAL_NOT_CONDUCTED
+    estimand: "cluster-randomized intention-to-treat contrasts of WASH-first, energy-first, simultaneous and delayed-simultaneous delivery"
+    required_inputs: "ethics approval, registration, cluster recruitment, allocation concealment, objective exposure first stages, blinded outcome adjudication and prespecified severe infection endpoint"
+    falsification: "allocation checks, contamination/spillover measurement, adherence, missing-outcome sensitivity and prespecified subgroup interaction tests"
+    stop_rule: "mortality is secondary unless a separately powered mega-trial is feasible"
+    paper_scope: "separate SPIRIT 2025/CONSORT 2025 cluster trial"

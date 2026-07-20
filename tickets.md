@@ -98,3 +98,56 @@ configuration behavior; Add a frozen-package integrity gate.
 - [x] Candidate evidence metadata is internally consistent.
 - [x] The Phase 13 integrity gate passes.
 - [ ] A fixed-point code review finds no unresolved high-severity regressions.
+
+# Infectious-mortality innovation layer
+
+Add a new, isolated layer above the frozen advanced analysis. It must sharpen
+the scientific question without changing the validated descriptive results or
+converting ecological associations into causal claims.
+
+## Resolve transition-order non-identifiability
+
+**Blocked by:** None.
+
+- [x] Report empirical support for WASH-first, energy-first, synchronous,
+  partial, no-discrete-transition, and ceiling states across prespecified
+  measurement and take-off definitions.
+- [x] Split coverage-blocked, gradual, ceiling, true-no-transition, partial,
+  and measurement-sensitive trajectories instead of pooling them as
+  `NO_DUAL_TAKEOFF`.
+- [x] Add a fuzzy four-state country-year panel and audited transition matrices.
+
+## Test complementarity and bottlenecks without causal overclaiming
+
+**Blocked by:** Resolve transition-order non-identifiability.
+
+- [x] Compare additive, interaction, bottleneck, and two-dimensional smooth
+  formulations using country-grouped out-of-fold prediction.
+- [x] Prespecify support thresholds, uncertainty summaries, and a negative
+  result state; label all results descriptive.
+
+## Validate service quality and cross-scale heterogeneity
+
+**Blocked by:** None.
+
+- [x] Acquire and hash the official WHO/UNICEF JMP world household workbook.
+- [x] Reconcile WDI safely managed measures with JMP source columns and retain
+  water-availability, water-quality, sanitation-management, and hygiene fields.
+- [x] For stable-core countries, extract wealth-quintile WASH gaps from the
+  official JMP inequalities workbooks and explicitly gate unavailable
+  infection-linked microdata and energy-use/reliability validation.
+
+## Make evidence and next-study value explicit
+
+**Blocked by:** Resolve transition-order non-identifiability; Test
+complementarity and bottlenecks without causal overclaiming; Validate service
+quality and cross-scale heterogeneity.
+
+- [x] Combine measurement, temporal, peer, selection, sequence, service-quality,
+  micro-validation, and policy evidence into named non-causal evidence states.
+- [x] Produce a transparent value-of-information research-priority screen, not
+  a country performance or intervention ranking.
+- [x] Register climate-resilience, target-trial, and randomized-sequence trial
+  inputs, estimands, falsification tests, and honest `BLOCKED_*` states.
+- [x] Update the manuscript, protocol, figures, manifest, independent verifier,
+  and full-suite tests; visually inspect every new figure.

@@ -1,0 +1,62 @@
+{
+  "acceptance_date": "2026-07-21",
+  "status": "PASS_WITH_EXPLICIT_EXTERNAL_BLOCKERS",
+  "requested_period": "2000-2021",
+  "artifacts": {
+    "manifest": {
+      "path": "reports/infectious_innovation/innovation_manifest.json",
+      "sha256": "6da95d0c612c1a712ed18a833d03154e6d7812076c8b86a089b8df35496a0c18",
+      "status": "PASS_INNOVATION_COMPUTATION"
+    },
+    "config": {
+      "path": "config/infectious_innovation.yml",
+      "sha256": "67e49b3d21c5d33fa287cb563c475093432de5f9f368608b102a05ab1dfdf900"
+    },
+    "verifier": {
+      "path": "scripts/verify_infectious_innovation.py",
+      "sha256": "e002949a6afddbfb67a6b4b83e0215bc1fdc3b9a13c8d7ca388ddeb58ef2c00b",
+      "result": "PASS"
+    },
+    "visual_evidence": {
+      "path": "docs/research/2026-07-21-infectious-innovation-visual-inspection.json",
+      "sha256": "57a9d4b7aa412763457fb85f91faf606378adba1d172ac69363f93618d693326",
+      "result": "PASS_VISUAL_INSPECTION"
+    }
+  },
+  "verified_counts": {
+    "countries": 183,
+    "sequence_definitions_per_country": 54,
+    "multistate_definitions_per_country_year": 36,
+    "multistate_country_years": 4026,
+    "observed_endpoint_paths": 169,
+    "blocked_endpoint_paths": 14,
+    "region_income_metadata_countries": 106,
+    "jmp_normalized_rows_preserved": 5742,
+    "jmp_normalized_year_range": "2000-2024",
+    "stable_core_inequality_rows": 84
+  },
+  "model_gate_results": {
+    "interaction": "NO_OUT_OF_COUNTRY_PREDICTIVE_SUPPORT",
+    "bottleneck": "SUPPORT_BOTTLENECK_CONSISTENT_ASSOCIATION",
+    "two_dimensional_smooth": "NO_OUT_OF_COUNTRY_PREDICTIVE_SUPPORT",
+    "interpretation": "Predictive and descriptive only; no causal complementarity, mechanism, mediation, or policy effect."
+  },
+  "external_blockers": [
+    "BLOCKER_GHE_REDISTRIBUTION_LICENSE",
+    "BLOCKED_CLIMATE_SHOCK_INPUT_NOT_ACQUIRED",
+    "BLOCKED_NO_COMPARABLE_ANNUAL_ENERGY_USE_RELIABILITY_SERIES",
+    "BLOCKED_CHILD_OUTCOME_MICRODATA_NOT_IN_JMP_WORKBOOK",
+    "BLOCKED_SUBNATIONAL_IMPLEMENTATION_AND_CLINICAL_OUTCOME_DATA",
+    "BLOCKED_PROSPECTIVE_TRIAL_NOT_CONDUCTED"
+  ],
+  "quality_gates": {
+    "full_test_suite": "66 passed, 5 pre-existing deprecation warnings",
+    "independent_advanced_verifier": "PASS",
+    "independent_innovation_verifier": "PASS",
+    "standards_review": "PASS",
+    "spec_review": "PASS",
+    "diff_check": "PASS",
+    "compile_check": "PASS"
+  },
+  "claim_boundary": "Completion applies to the reproducible descriptive innovation layer and its future-study protocols. It does not claim that unavailable causal, household-microdata, climate-resilience, or randomized clinical evidence has been produced."
+}

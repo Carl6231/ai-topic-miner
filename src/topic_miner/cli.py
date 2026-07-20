@@ -362,6 +362,13 @@ def cmd_run_infectious_advanced(args: argparse.Namespace) -> None:
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
 
 
+def cmd_run_infectious_innovation(args: argparse.Namespace) -> None:
+    from topic_miner.infectious_innovation_pipeline import run_infectious_innovation
+
+    manifest = run_infectious_innovation(args.config)
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Mine candidate research questions from public country-year datasets.")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -404,6 +411,13 @@ def build_parser() -> argparse.ArgumentParser:
     advanced.add_argument("--config", default="config/infectious_advanced.yml")
     advanced.add_argument("--base-config", default="config/infectious_child_mortality.yml")
     advanced.set_defaults(func=cmd_run_infectious_advanced)
+
+    innovation = sub.add_parser(
+        "run-infectious-innovation",
+        help="Run transition-identifiability, multistate, complementarity, and JMP validation analyses.",
+    )
+    innovation.add_argument("--config", default="config/infectious_innovation.yml")
+    innovation.set_defaults(func=cmd_run_infectious_innovation)
 
     return parser
 

@@ -108,7 +108,32 @@ result remains ecological and associational; policy events have explicit
 `BLOCKED_*` states when donor, first-stage, pretreatment-fit, or time-window
 requirements fail.
 
-The main command also downloads the six official country workbooks in memory, confirms their `0-4` point estimates against the annual OData construction after converting thousands to persons, records workbook hashes, and does not persist the workbook bytes. `python scripts/reconcile_ghe_xlsx_anchors.py` can rerun that gate independently.
+Run the isolated innovation layer only after the advanced verifier passes:
+
+```bash
+python -m topic_miner.cli run-infectious-innovation \
+  --config config/infectious_innovation.yml
+python scripts/verify_infectious_innovation.py
+```
+
+This layer separates identifiable infrastructure order from gradual,
+partial, ceiling, coverage-blocked, and measurement-sensitive trajectories;
+constructs a fuzzy four-state transition panel; compares additive,
+interaction, bottleneck, and two-dimensional smooth formulations using
+country-grouped out-of-fold prediction; and validates WASH service quality and
+stable-core wealth gradients with official WHO/UNICEF JMP workbooks. Empirical
+sequence support is not a posterior probability, predictive interaction is not
+causal synergy, and the value-of-information output is a research-priority
+screen rather than a country performance ranking. Climate, household energy
+reliability/use, infection-linked microdata, target-trial, and randomized-trial
+extensions remain explicit `BLOCKED_*` states until their required data or
+prospective studies exist.
+
+The primary screen command also downloads the six official GHE country
+workbooks in memory, confirms their `0-4` point estimates against the annual
+OData construction after converting thousands to persons, records workbook
+hashes, and does not persist the workbook bytes.
+`python scripts/reconcile_ghe_xlsx_anchors.py` can rerun that gate independently.
 
 ## What the algorithms do
 

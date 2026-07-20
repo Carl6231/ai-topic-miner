@@ -1,0 +1,45 @@
+{
+  "inspection_date": "2026-07-21",
+  "status": "PASS_VISUAL_INSPECTION",
+  "method": "Opened every final exported PNG at original resolution after the final pipeline run.",
+  "global_checks": {
+    "no_clipping": true,
+    "labels_legible": true,
+    "titles_match_estimands": true,
+    "claim_boundaries_visible_where_needed": true,
+    "color_encoding_explained": true
+  },
+  "figures": [
+    {
+      "path": "reports/infectious_innovation/figures/figure1_transition_identifiability.png",
+      "sha256": "045ab5b4beda7b04a45e019b80d8dbb97a2f5f29910b99b93d9ae3b1391fab1a",
+      "pixels": "1710x988",
+      "inspection": "PASS; all five observed identifiability categories and counts are readable."
+    },
+    {
+      "path": "reports/infectious_innovation/figures/figure2_multistate_endpoint_paths.png",
+      "sha256": "c91d4e2ae8f9fb8ff571eaea152cf88aba17f7e2cfc7c757d582a81dcf6bb2d6",
+      "pixels": "1387x1140",
+      "inspection": "PASS; the 4-by-4 path matrix, period labels, counts, and color scale are readable."
+    },
+    {
+      "path": "reports/infectious_innovation/figures/figure3_complementarity_model_comparison.png",
+      "sha256": "8c54f88a299d4d0087832658d046c0fad1420a11469a634211c9a2c33c473060",
+      "pixels": "1557x912",
+      "inspection": "PASS; zero line, clustered-bootstrap intervals, and the prespecified 2%/90% support-gate legend are explicit."
+    },
+    {
+      "path": "reports/infectious_innovation/figures/figure4_stable_core_wash_inequality.png",
+      "sha256": "3c31f0ba1c8b3f6d95f7eba0914d3738cdec442f46eeab7035065d181395795b",
+      "pixels": "1710x988",
+      "inspection": "PASS; country codes and expanded service labels replace cryptic JMP variable codes."
+    },
+    {
+      "path": "reports/infectious_innovation/figures/figure5_value_of_information.png",
+      "sha256": "def733209145bd606d5350ed6cd2db95f8f0640862958fafe04c028dc7b07c46",
+      "pixels": "1520x1007",
+      "inspection": "PASS; the title explicitly states that the score is research priority, not country performance."
+    }
+  ],
+  "scientific_note": "Visual acceptance does not upgrade any descriptive association to a causal, clinical, or policy-effect claim."
+}
