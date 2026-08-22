@@ -17,6 +17,17 @@ dependencies = [
 [project.optional-dependencies]
 llm = ["openai>=2.0.0"]
 dev = ["pytest>=8.0"]
+advanced-analysis = [
+  "esda>=2.10",
+  "geopandas>=1.1",
+  "jsonschema>=4.26",
+  "libpysal>=4.15",
+  "openpyxl>=3.1",
+  "patsy>=1.0",
+  "ruptures>=1.1.10",
+  "spreg>=1.9",
+  "statsmodels>=0.14.6",
+]
 
 [project.scripts]
 topic-miner = "topic_miner.cli:main"

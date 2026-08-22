@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Carl6231/ai-topic-miner/schemas/advanced-country-audit-v1.json",
+  "title": "Advanced country trajectory audit record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "analysis_window",
+    "country_code",
+    "country_name",
+    "main_joint_state",
+    "carbon",
+    "energy",
+    "bootstrap",
+    "benchmarks",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {"const": "advanced-country-audit-v1"},
+    "analysis_window": {"const": "1990-2023"},
+    "country_code": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "country_name": {"type": "string", "minLength": 1},
+    "main_joint_state": {"$ref": "#/$defs/jointState"},
+    "carbon": {"$ref": "#/$defs/trajectory"},
+    "energy": {"$ref": "#/$defs/trajectory"},
+    "bootstrap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "replicates",
+        "block_length",
+        "top_joint_state",
+        "top_probability",
+        "normalized_entropy",
+        "joint_state_probabilities"
+      ],
+      "properties": {
+        "replicates": {"type": "integer", "minimum": 100},
+        "block_length": {"type": "integer", "minimum": 2},
+        "top_joint_state": {"$ref": "#/$defs/jointState"},
+        "top_probability": {"type": "number", "minimum": 0, "maximum": 1},
+        "normalized_entropy": {"type": "number", "minimum": 0, "maximum": 1},
+        "joint_state_probabilities": {
+          "type": "object",
+          "minProperties": 9,
+          "maxProperties": 9,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "benchmarks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["endpoint", "five_year_mean", "theil_sen"],
+      "properties": {
+        "endpoint": {"$ref": "#/$defs/jointState"},
+        "five_year_mean": {"$ref": "#/$defs/jointState"},
+        "theil_sen": {"$ref": "#/$defs/jointState"}
+      }
+    },
+    "time_validation": {
+      "type": ["object", "null"],
+      "additionalProperties": {"type": "string"}
+    },
+    "kaya": {
+      "type": ["object", "null"],
+      "additionalProperties": {"type": ["number", "string"]}
+    },
+    "mixture": {
+      "type": ["object", "null"],
+      "additionalProperties": {"type": ["number", "integer"]}
+    },
+    "spatial": {
+      "type": ["object", "null"],
+      "additionalProperties": {"type": "number"}
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["indicator_id", "source", "unit"],
+        "properties": {
+          "indicator_id": {"type": "string"},
+          "source": {"type": "string"},
+          "unit": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "jointState": {
+      "type": "string",
+      "enum": [
+        "CO2 decline | energy decline",
+        "CO2 decline | energy stable",
+        "CO2 decline | energy rise",
+        "CO2 stable | energy decline",
+        "CO2 stable | energy stable",
+        "CO2 stable | energy rise",
+        "CO2 rise | energy decline",
+        "CO2 rise | energy stable",
+        "CO2 rise | energy rise"
+      ]
+    },
+    "trajectory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "magnitude",
+        "shape",
+        "model",
+        "breakpoint_year",
+        "fitted_fraction_change",
+        "r_squared",
+        "n_observations"
+      ],
+      "properties": {
+        "state": {"enum": ["decline", "stable", "rise"]},
+        "magnitude": {"enum": ["stable", "small", "moderate", "large"]},
+        "shape": {"type": "string"},
+        "model": {"enum": ["linear", "segmented"]},
+        "breakpoint_year": {"type": ["integer", "null"], "minimum": 1990, "maximum": 2023},
+        "fitted_fraction_change": {"type": "number"},
+        "r_squared": {"type": "number"},
+        "n_observations": {"type": "integer", "minimum": 10}
+      }
+    }
+  }
+}

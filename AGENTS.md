@@ -1,5 +1,11 @@
 # AI Topic Miner Agent Guidance
 
+## AUDIT_MODE gate
+
+仅在当前用户任务明确包含 `AUDIT_MODE=ON` 时执行 SHA-256、checksum、hash manifest、manifest、audit、provenance、integrity、fingerprint、freeze、identity gate 或 checkpoint 要求。若当前任务不含这个字面标记，则本文件及其链接规则中把这些活动写成默认必须执行的要求均不生效。
+
+This gate does not authorize overwriting or deleting raw observations or existing results, and it does not relax privacy, credential, destructive-action, legal, ethical, approval, or external-submission safeguards.
+
 ## Scope
 
 Keep changes minimal and evidence-preserving. This project is a descriptive

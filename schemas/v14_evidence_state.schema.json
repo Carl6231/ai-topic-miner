@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Carl6231/ai-topic-miner/schemas/v14-evidence-state-v1.json",
+  "title": "v14 certainty-stability country evidence state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "country",
+    "study_context",
+    "windows",
+    "temporal_stability",
+    "claim_gate",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "v14-evidence-state-v1"},
+    "record_id": {"type": "string", "pattern": "^v14:[A-Z]{3}:1990-2023$"},
+    "country": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "name", "region", "income_group"],
+      "properties": {
+        "code": {"type": "string", "pattern": "^[A-Z]{3}$"},
+        "name": {"type": "string", "minLength": 1},
+        "region": {"type": "string", "minLength": 1},
+        "income_group": {"type": "string", "minLength": 1}
+      }
+    },
+    "study_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["analysis_type", "cohort_definition", "overall_child_survival_gain", "primary_question"],
+      "properties": {
+        "analysis_type": {"const": "descriptive_ecological_country_screen"},
+        "cohort_definition": {"type": "string", "minLength": 20},
+        "overall_child_survival_gain": {"const": true},
+        "primary_question": {"type": "string", "minLength": 20}
+      }
+    },
+    "windows": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["full", "early", "late"],
+      "properties": {
+        "full": {"$ref": "#/$defs/windowEvidence"},
+        "early": {"$ref": "#/$defs/windowEvidence"},
+        "late": {"$ref": "#/$defs/windowEvidence"}
+      }
+    },
+    "temporal_stability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "early_state",
+        "late_state",
+        "hard_state_stable",
+        "temporal_stability_probability",
+        "evidence_category",
+        "interpretation"
+      ],
+      "properties": {
+        "early_state": {"$ref": "#/$defs/jointState"},
+        "late_state": {"$ref": "#/$defs/jointState"},
+        "hard_state_stable": {"type": "boolean"},
+        "temporal_stability_probability": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence_category": {
+          "enum": [
+            "HIGH_CERTAINTY_HIGH_STABILITY",
+            "HIGH_CERTAINTY_LOW_STABILITY",
+            "HIGH_CERTAINTY_INTERMEDIATE_STABILITY",
+            "WITHIN_WINDOW_UNCERTAIN"
+          ]
+        },
+        "interpretation": {"type": "string", "minLength": 20}
+      }
+    },
+    "claim_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_ceiling",
+        "simulation_performance_status",
+        "transition_language",
+        "allowed_claim_ids",
+        "blocked_claim_ids",
+        "required_phrasing",
+        "downgrade_reasons"
+      ],
+      "properties": {
+        "claim_ceiling": {
+          "enum": [
+            "CONSERVATIVE_LOW_OVERLAP_FLAG",
+            "DESCRIPTIVE_HIGH_STABILITY",
+            "DESCRIPTIVE_INTERMEDIATE_STABILITY",
+            "WITHIN_WINDOW_UNCERTAIN"
+          ]
+        },
+        "simulation_performance_status": {"enum": ["PASS", "FAIL"]},
+        "transition_language": {"enum": ["VALIDATED", "EXPLORATORY"]},
+        "allowed_claim_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 3}
+        },
+        "blocked_claim_ids": {
+          "type": "array",
+          "minItems": 5,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 3}
+        },
+        "required_phrasing": {"type": "string", "minLength": 20},
+        "downgrade_reasons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 5}
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol_sha256",
+        "input_hashes",
+        "analysis_manifest_sha256",
+        "simulation_gate_sha256",
+        "repository_url",
+        "sources",
+        "generated_date"
+      ],
+      "properties": {
+        "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "input_hashes": {
+          "type": "object",
+          "minProperties": 3,
+          "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        },
+        "analysis_manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "simulation_gate_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "repository_url": {"type": "string", "format": "uri"},
+        "sources": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["indicator_id", "provider", "url", "unit", "role"],
+            "properties": {
+              "indicator_id": {"type": "string"},
+              "provider": {"type": "string"},
+              "url": {"type": "string", "format": "uri"},
+              "unit": {"type": "string"},
+              "role": {"enum": ["cohort_and_context", "primary_state_dimension"]}
+            }
+          }
+        },
+        "generated_date": {"type": "string", "format": "date"}
+      }
+    }
+  },
+  "$defs": {
+    "jointState": {
+      "type": "string",
+      "enum": [
+        "CO2 decline | energy decline",
+        "CO2 decline | energy stable",
+        "CO2 decline | energy rise",
+        "CO2 stable | energy decline",
+        "CO2 stable | energy stable",
+        "CO2 stable | energy rise",
+        "CO2 rise | energy decline",
+        "CO2 rise | energy stable",
+        "CO2 rise | energy rise"
+      ]
+    },
+    "trajectory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "model", "breakpoint_year", "fitted_fraction_change"],
+      "properties": {
+        "state": {"enum": ["decline", "stable", "rise"]},
+        "model": {"enum": ["linear", "segmented"]},
+        "breakpoint_year": {"type": ["integer", "null"], "minimum": 1990, "maximum": 2023},
+        "fitted_fraction_change": {"type": "number"}
+      }
+    },
+    "membership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "replicates",
+        "block_length",
+        "assigned_state_probability",
+        "modal_state",
+        "modal_state_probability",
+        "modal_state_agreement",
+        "normalized_entropy",
+        "high_certainty",
+        "joint_state_probabilities"
+      ],
+      "properties": {
+        "replicates": {"type": "integer", "minimum": 1000},
+        "block_length": {"type": "integer", "minimum": 2},
+        "assigned_state_probability": {"type": "number", "minimum": 0, "maximum": 1},
+        "modal_state": {"$ref": "#/$defs/jointState"},
+        "modal_state_probability": {"type": "number", "minimum": 0, "maximum": 1},
+        "modal_state_agreement": {"type": "boolean"},
+        "normalized_entropy": {"type": "number", "minimum": 0, "maximum": 1},
+        "high_certainty": {"type": "boolean"},
+        "joint_state_probabilities": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "CO2 decline | energy decline",
+            "CO2 decline | energy stable",
+            "CO2 decline | energy rise",
+            "CO2 stable | energy decline",
+            "CO2 stable | energy stable",
+            "CO2 stable | energy rise",
+            "CO2 rise | energy decline",
+            "CO2 rise | energy stable",
+            "CO2 rise | energy rise"
+          ],
+          "properties": {
+            "CO2 decline | energy decline": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 decline | energy stable": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 decline | energy rise": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 stable | energy decline": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 stable | energy stable": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 stable | energy rise": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 rise | energy decline": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 rise | energy stable": {"type": "number", "minimum": 0, "maximum": 1},
+            "CO2 rise | energy rise": {"type": "number", "minimum": 0, "maximum": 1}
+          }
+        }
+      }
+    },
+    "windowEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_year",
+        "end_year",
+        "deterministic_joint_state",
+        "membership",
+        "carbon",
+        "energy",
+        "child_survival"
+      ],
+      "properties": {
+        "start_year": {"type": "integer", "minimum": 1990, "maximum": 2023},
+        "end_year": {"type": "integer", "minimum": 1990, "maximum": 2023},
+        "deterministic_joint_state": {"$ref": "#/$defs/jointState"},
+        "membership": {"$ref": "#/$defs/membership"},
+        "carbon": {"$ref": "#/$defs/trajectory"},
+        "energy": {"$ref": "#/$defs/trajectory"},
+        "child_survival": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["fitted_fraction_change", "improved_in_window"],
+          "properties": {
+            "fitted_fraction_change": {"type": "number"},
+            "improved_in_window": {"type": "boolean"}
+          }
+        }
+      }
+    }
+  }
+}

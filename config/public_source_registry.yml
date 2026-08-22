@@ -1,0 +1,256 @@
+study:
+  title: "Public-source expansion audit for the child infectious-mortality infrastructure screen"
+  design: "source-discovery and coverage audit; no causal effect estimation"
+  claim_boundary: "Coverage, access, and linkage readiness are audited. No source is treated as causal evidence merely because it is linkable."
+
+universe:
+  path: data/processed/infectious_screen/who_ghe_under5_outcomes.csv
+  start_year: 2000
+  end_year: 2021
+  expected_countries: 183
+  expected_country_years: 4026
+  natural_earth_path: data/raw/natural_earth/ne_10m_admin_0_countries.zip
+
+outputs:
+  raw_dir: data/raw/public_source_registry
+  processed_dir: data/processed/public_source_registry
+  report_dir: reports/public_source_registry
+
+sources:
+  - source_id: dhs_surveys
+    name: DHS survey metadata and approved microdata
+    owner: The DHS Program
+    family: child_household_microdata
+    scientific_role: cross_scale_validation
+    priority_tier: 1
+    metadata_url: https://api.dhsprogram.com/rest/dhs/surveys
+    landing_url: https://dhsprogram.com/data/
+    coverage_strategy: dhs_api
+    access_class: free_registration_and_project_approval
+    license_status: restricted_redistribution
+    redistribution_note: "Approved files are limited to the registered project and must not be redistributed."
+    causal_status: observational_microdata
+
+  - source_id: mics_surveys
+    name: UNICEF Multiple Indicator Cluster Surveys
+    owner: UNICEF and participating national statistical authorities
+    family: child_household_microdata
+    scientific_role: cross_scale_validation
+    priority_tier: 1
+    metadata_url: https://mics.unicef.org/surveys
+    landing_url: https://mics.unicef.org/surveys
+    coverage_strategy: probe_only
+    access_class: research_request_or_country_approval
+    license_status: restricted_redistribution
+    redistribution_note: "Survey microdata and GIS access are governed by the applicable country/UNICEF approval."
+    causal_status: observational_microdata
+
+  - source_id: esmap_mtf
+    name: World Bank ESMAP Multi-Tier Framework surveys
+    owner: World Bank Energy Sector Management Assistance Program
+    family: energy_service_quality
+    scientific_role: measurement_validation
+    priority_tier: 1
+    metadata_url: https://microdata.worldbank.org/api/catalog/search?sk=MTF
+    landing_url: https://www.worldbank.org/en/programs/lsms/priority-themes/survey-methods/energy
+    coverage_strategy: worldbank_mtf_api
+    access_class: public_use_for_catalogued_surveys
+    license_status: public_use_restricted_redistribution
+    redistribution_note: "World Bank PUF terms require citation/confidentiality and prohibit redistribution without prior permission; GPS is commonly removed."
+    causal_status: observational_microdata
+
+  - source_id: chirps_v3
+    name: CHIRPS v3 precipitation
+    owner: Climate Hazards Center, University of California Santa Barbara
+    family: climate_shock
+    scientific_role: prespecified_exposure_candidate
+    priority_tier: 1
+    metadata_url: https://www.chc.ucsb.edu/data/chirps3
+    landing_url: https://www.chc.ucsb.edu/data/chirps3
+    coverage_strategy: chirps_spatial_potential
+    access_class: open_direct
+    license_status: public_domain
+    redistribution_note: "Use the official archive and record product version, preliminary/final status, and retrieval date."
+    causal_status: exogenous_shock_candidate_not_design_by_itself
+
+  - source_id: era5_land
+    name: ERA5-Land hourly data
+    owner: Copernicus Climate Change Service / ECMWF
+    family: climate_shock
+    scientific_role: prespecified_exposure_candidate
+    priority_tier: 1
+    metadata_url: https://cds.climate.copernicus.eu/api/catalogue/v1/collections/reanalysis-era5-land
+    landing_url: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land?tab=overview
+    coverage_strategy: global_spatial_potential
+    access_class: open_direct_or_free_account
+    license_status: CC_BY_4_0
+    redistribution_note: "Attribution and the exact Copernicus product licence must accompany derived exposures."
+    causal_status: exogenous_shock_candidate_not_design_by_itself
+
+  - source_id: glaas_2024_25
+    name: GLAAS 2024/2025 country survey
+    owner: WHO and UNICEF
+    family: wash_system_capacity
+    scientific_role: implementation_context
+    priority_tier: 2
+    metadata_url: https://glaas.who.int/
+    landing_url: https://glaas.who.int/
+    data_url: https://cdn.who.int/media/docs/default-source/wash-documents/glaas/glaas-2024-2025/glaas_2024_25_full_country_dataset_24-jan-2026.xlsx?sfvrsn=1ac68ce4_3
+    coverage_strategy: glaas_xlsx
+    coverage_year: 2024
+    access_class: open_direct
+    license_status: dataset_terms_need_confirmation
+    redistribution_note: "The R package code licence is not automatically the licence for the WHO/UNICEF data."
+    causal_status: low_frequency_country_context
+
+  - source_id: wuenic_dpt3
+    name: WHO/UNICEF DTP3 immunization coverage via WDI
+    owner: WHO and UNICEF; mirrored by World Bank WDI
+    family: immunization
+    scientific_role: alternative_explanation_sensitivity
+    priority_tier: 2
+    metadata_url: https://api.worldbank.org/v2/country/all/indicator/SH.IMM.IDPT
+    landing_url: https://data.unicef.org/resources/dataset/immunization/
+    coverage_strategy: worldbank_indicator
+    indicator_id: SH.IMM.IDPT
+    access_class: open_direct
+    license_status: CC_BY_3_IGO_UNICEF_download
+    redistribution_note: "Record both the primary WHO/UNICEF vintage and the WDI mirror retrieval date."
+    causal_status: modelled_or_reconciled_country_estimate
+
+  - source_id: wuenic_hib3
+    name: WHO/UNICEF Hib3 immunization coverage via WDI
+    owner: WHO and UNICEF; mirrored by World Bank WDI
+    family: immunization
+    scientific_role: alternative_explanation_sensitivity
+    priority_tier: 2
+    metadata_url: https://api.worldbank.org/v2/country/all/indicator/SH.IMM.HIB3
+    landing_url: https://data.unicef.org/resources/dataset/immunization/
+    coverage_strategy: worldbank_indicator
+    indicator_id: SH.IMM.HIB3
+    access_class: open_direct
+    license_status: CC_BY_3_IGO_UNICEF_download
+    redistribution_note: "Coverage may be interpolated or reconciled; do not label it as a raw administrative observation."
+    causal_status: modelled_or_reconciled_country_estimate
+
+  - source_id: jme_stunting
+    name: Joint Child Malnutrition Estimates, stunting via WDI
+    owner: UNICEF, WHO and World Bank
+    family: child_nutrition
+    scientific_role: alternative_explanation_sensitivity
+    priority_tier: 2
+    metadata_url: https://api.worldbank.org/v2/country/all/indicator/SH.STA.STNT.ZS
+    landing_url: https://data.unicef.org/topic/nutrition/malnutrition/
+    coverage_strategy: worldbank_indicator
+    indicator_id: SH.STA.STNT.ZS
+    access_class: open_direct
+    license_status: source_terms_apply
+    redistribution_note: "These are intermittent survey/model estimates, not an annual measured exposure."
+    causal_status: survey_or_model_estimate
+
+  - source_id: jme_wasting
+    name: Joint Child Malnutrition Estimates, wasting via WDI
+    owner: UNICEF, WHO and World Bank
+    family: child_nutrition
+    scientific_role: alternative_explanation_sensitivity
+    priority_tier: 2
+    metadata_url: https://api.worldbank.org/v2/country/all/indicator/SH.STA.WAST.ZS
+    landing_url: https://data.unicef.org/topic/nutrition/malnutrition/
+    coverage_strategy: worldbank_indicator
+    indicator_id: SH.STA.WAST.ZS
+    access_class: open_direct
+    license_status: source_terms_apply
+    redistribution_note: "These are intermittent survey/model estimates, not an annual measured exposure."
+    causal_status: survey_or_model_estimate
+
+  - source_id: ghed_spending
+    name: WHO Global Health Expenditure Database via WDI
+    owner: World Health Organization; mirrored by World Bank WDI
+    family: health_system_financing
+    scientific_role: alternative_explanation_sensitivity
+    priority_tier: 2
+    metadata_url: https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS
+    landing_url: https://apps.who.int/nha/database/Home/Index/en/en
+    coverage_strategy: worldbank_indicator
+    indicator_id: SH.XPD.CHEX.GD.ZS
+    access_class: open_direct
+    license_status: WHO_terms_dataset_specific_licence_unclear
+    redistribution_note: "Use is open, but verify dataset-specific redistribution terms before publishing extracts."
+    causal_status: country_system_context
+
+  - source_id: ucdp_ged
+    name: UCDP Georeferenced Event Dataset
+    owner: Uppsala Conflict Data Program
+    family: conflict_shock
+    scientific_role: exclusion_or_falsification_context
+    priority_tier: 3
+    metadata_url: https://ucdp.uu.se/downloads/
+    landing_url: https://ucdp.uu.se/downloads/
+    coverage_strategy: probe_only
+    access_class: open_download_api_token_required
+    license_status: CC_BY_4_0
+    redistribution_note: "Freeze and cite the UCDP version; API access requires a token even though versioned direct files are available."
+    causal_status: event_context
+
+  - source_id: unhcr_population
+    name: UNHCR Refugee Data Finder population API
+    owner: UNHCR
+    family: displacement
+    scientific_role: exclusion_or_context
+    priority_tier: 3
+    metadata_url: https://api.unhcr.org/population/v1/population/?limit=1&yearFrom=2000&yearTo=2021
+    landing_url: https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-api.html
+    coverage_strategy: probe_only
+    access_class: open_api
+    license_status: CC_BY_4_0_with_supplemental_terms
+    redistribution_note: "Reporting completeness varies by population type, origin, asylum country and year."
+    causal_status: country_context
+
+  - source_id: emdat
+    name: EM-DAT International Disaster Database
+    owner: Centre for Research on the Epidemiology of Disasters
+    family: disaster_shock
+    scientific_role: event_context_or_candidate_exposure
+    priority_tier: 3
+    metadata_url: https://doc.emdat.be/docs/data-accessibility/
+    landing_url: https://doc.emdat.be/docs/data-accessibility/
+    coverage_strategy: probe_only
+    access_class: free_noncommercial_registration
+    license_status: restricted_substantial_redistribution
+    redistribution_note: "Terms prohibit redistributing a substantial part or creating a substitute database."
+    causal_status: recorded_event_not_randomized_treatment
+
+  - source_id: iati_datastore
+    name: IATI Datastore
+    owner: International Aid Transparency Initiative
+    family: development_finance
+    scientific_role: implementation_context_or_event_discovery
+    priority_tier: 3
+    metadata_url: https://reference.iatistandard.org/en/iati-tools-and-resources/iati-datastore/
+    landing_url: https://reference.iatistandard.org/en/iati-tools-and-resources/iati-datastore/
+    coverage_strategy: probe_only
+    access_class: public_search_api_key_for_api
+    license_status: publisher_level_terms_vary
+    redistribution_note: "Commitments and disbursements are not household treatment; publisher completeness varies."
+    causal_status: implementation_context
+
+  - source_id: who_household_energy_db
+    name: WHO Household Energy Database
+    owner: World Health Organization
+    family: energy_service_quality
+    scientific_role: measurement_validation
+    priority_tier: 2
+    metadata_url: https://www.who.int/data/gho/data/themes/air-pollution/who-household-energy-db
+    landing_url: https://www.who.int/data/gho/data/themes/air-pollution/who-household-energy-db
+    coverage_strategy: probe_only
+    access_class: research_request_and_data_sharing_agreement
+    license_status: restricted_redistribution
+    redistribution_note: "WHO states that the database is available on request for research/non-profit use under a data-sharing agreement."
+    causal_status: exposure_measurement_source
+
+admission_rules:
+  minimum_country_overlap_for_microdata_application: 30
+  minimum_public_mtf_countries_for_pilot: 5
+  minimum_country_year_fraction_for_panel_sensitivity: 0.40
+  minimum_country_fraction_for_spatial_potential: 0.75
+  maximum_exact_year_tolerance_for_pilot: 3

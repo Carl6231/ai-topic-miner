@@ -1,0 +1,199 @@
+project:
+  title: Cross-scale triangulation of household WASH-energy gaps and child infectious morbidity
+  status: PHASE2_DESIGN_FREEZE
+  claim_boundary: >-
+    Secondary observational analysis for association and cross-scale consistency
+    assessment only. It does not identify causal effects, clinical diagnoses,
+    attributable deaths, or policy impacts.
+
+scope:
+  start_year: 2000
+  end_year: 2021
+  countries:
+    KE: KEN
+    LB: LBR
+    NI: NER
+    NP: NPL
+    ZM: ZMB
+  required_recode_types: [BR, HR, IR, KR, PR]
+  primary_recode: KR
+  primary_population: living children aged 0-59 months with a valid recent-diarrhoea response
+
+variables:
+  keys: [v000, v001, v002, v003]
+  survey_design: [v005, v021, v022, v023, v024]
+  eligibility: [b3, b5, v008]
+  outcomes:
+    diarrhoea: h11
+    cough: h31
+    short_rapid_breathing: h31b
+    chest_related_breathing: h31c
+  exposures:
+    drinking_water_source: v113
+    water_collection_time: v115
+    toilet_facility: v116
+    electricity: v119
+    shared_toilet: v160
+    cooking_fuel: v161
+  covariates:
+    child_sex: b4
+    birth_order: bord
+    maternal_age: v012
+    maternal_education: v106
+    residence: v025
+    wealth_quintile: v190
+  asset_variables: [v120, v121, v122, v123, v124, v125]
+
+coding:
+  water_source:
+    order: [exclude, unimproved, improved, ambiguous]
+    exclude:
+      - "not de jure"
+      - "not dejure"
+      - "not a de"
+      - "other"
+    unimproved:
+      - "open well"
+      - "unprotected well"
+      - "unprotected spring"
+      - "surface water"
+      - "river"
+      - "stream"
+      - "pond"
+      - "lake"
+      - "dam"
+      - "canal"
+      - "irrigation"
+    improved:
+      - "piped"
+      - "public tap"
+      - "communal tap"
+      - "neighbor's tap"
+      - "nieghbor's tap"
+      - "standpipe"
+      - "tube well"
+      - "tubewell"
+      - "borehole"
+      - "covered well"
+      - "protected well"
+      - "protected spring"
+      - "rainwater"
+    ambiguous: []
+    broad_improved:
+      - "bottled water"
+      - "sachet water"
+      - "tanker truck"
+      - "cart with small tank"
+      - "water vendor"
+  sanitation:
+    order: [exclude, unimproved, improved, ambiguous]
+    exclude:
+      - "not de jure"
+      - "not dejure"
+      - "not a de"
+      - "other"
+    unimproved:
+      - "no facility"
+      - "bush"
+      - "field"
+      - "without slab"
+      - "open pit"
+      - "bucket"
+      - "hanging"
+    improved:
+      - "flush toilet"
+      - "flush to piped"
+      - "flush - to piped"
+      - "flush to septic"
+      - "flush - to septic"
+      - "flush to pit"
+      - "flush - to pit"
+      - "ventilated improved pit"
+      - "ventilated/improved pit latrine"
+      - "pit latrine - ventilated improved"
+      - "pit latrine with slab"
+      - "pit latrine - with slab"
+      - "composting toilet"
+      - "vip"
+    ambiguous: []
+  cooking_fuel:
+    order: [exclude, clean, polluting, ambiguous]
+    exclude:
+      - "not de jure"
+      - "not dejure"
+      - "not a de"
+      - "no food cooked"
+      - "do not cook"
+      - "other"
+    clean:
+      - "electricity"
+      - "lpg"
+      - "natural gas"
+      - "biogas"
+      - "solar"
+      - "alcohol"
+      - "ethanol"
+    polluting:
+      - "kerosene"
+      - "coal"
+      - "lignite"
+      - "charcoal"
+      - "wood"
+      - "firewood"
+      - "straw"
+      - "shrubs"
+      - "grass"
+      - "agricultural crop"
+      - "dung"
+      - "chulo"
+      - "traditional"
+    ambiguous: []
+
+analysis:
+  primary_outcome:
+    name: recent_diarrhoea
+    positive_codes: [1, 2]
+    negative_codes: [0]
+    excluded_codes: [8]
+  secondary_outcome:
+    name: strict_ari_symptom_proxy
+    rule: h31 in [1,2] and h31b == 1 and h31c in [1,3]
+    comparable_survey_requirement: h31c must be present
+  exposure:
+    water_basic_time_max_minutes: 30
+    water_on_premises_code: 996
+    adequate_state: both WASH-basic proxy and household-energy proxy are adequate
+    gap_states: [wash_only_gap, energy_only_gap, double_gap]
+  primary_model:
+    estimand: adjusted prevalence ratio for recent diarrhoea comparing double gap with any non-double infrastructure state
+    design: survey-specific modified Poisson model with DHS weights, PSU and strata
+    pooling: random-effects meta-analysis across survey rounds
+    covariates: [child_age_months, child_sex, maternal_age, maternal_education, residence, birth_order, non_infrastructure_asset_score]
+    stable_core: surveys with a feasible non-infrastructure asset score
+    asset_score_minimum_observed_items: 3
+    asset_score_minimum_valid_proportion: 0.90
+    minimum_exposure_group_count: 100
+    minimum_outcome_events_per_group: 10
+    primary_strata_variable: v022
+    lonely_psu_rule: adjust
+  sensitivity:
+    - DHS wealth-quintile adjustment in the 14 surveys where v190 is available
+    - models without socioeconomic asset adjustment
+    - exclude ambiguous water, sanitation and cooking-fuel labels
+    - alternate broad improved-source classification
+    - four-state model restricted to surveys with at least 50 children in the adequate reference state
+    - urban and rural strata
+    - leave-one-country-out pooling
+    - alternate v023 design strata
+    - strict ARI symptom proxy in surveys with h31c
+    - child sex as a negative-control outcome for residual selection
+  multiplicity:
+    primary_contrast: double_gap versus any non-double infrastructure state
+    secondary_contrast: four-state comparison with adequate as reference
+    secondary_tests: Benjamini-Hochberg false-discovery-rate adjustment
+
+reporting:
+  guideline: STROBE
+  preregistration: OSF draft before exposure-outcome modelling
+  irb_status: PENDING_INSTITUTIONAL_DETERMINATION
+  disclosure: aggregate survey-level results only; no row-level data or cluster coordinates
